@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-09",
+  "updated": "2026-11-16",
   "shows": [
     {
       "id": "yancey-richardson-gallery::dark-waves-rising",
@@ -55,17 +55,6 @@
       "image": "https://cdn.sanity.io/images/cctd4ker/production/18f96c20ef2c369072c289525228d05c18208b6c-5120x2880.jpg?w=600&q=75&auto=format",
       "isPhotography": true,
       "photoNote": "Paintings, drawings and photographs, ending with Stieglitz's Equivalents"
-    },
-    {
-      "id": "bienvenu-steinberg-c::higher-perplexity",
-      "galleryId": "bienvenu-steinberg-c",
-      "title": "Higher Perplexity",
-      "artists": "Marco Maggi",
-      "closes": "2026-11-14",
-      "url": "https://www.bsandcgallery.com/exhibitions/marco-maggi9",
-      "image": "https://static-assets.artlogic.net/w_1800,h_1800,c_limit/exhibit-e/53c468fda9aa2c93028b4568/20d20dfa375592d7e33e3f39f3c8ebe6.jpeg",
-      "isPhotography": false,
-      "photoNote": "Incised paper and drawing works"
     },
     {
       "id": "schomburg-center-for-research-in-black-culture::forging-ahead-recent-acquisitions-of-black-women-artists",
@@ -154,17 +143,6 @@
       "image": null,
       "isPhotography": true,
       "photoNote": "Vintage and modern photographic prints shot on Leica film cameras"
-    },
-    {
-      "id": "sundaram-tagore-gallery::miya-ando-rain-drawings",
-      "galleryId": "sundaram-tagore-gallery",
-      "title": "Miya Ando: Rain Drawings",
-      "artists": "Miya Ando",
-      "closes": "2026-11-14",
-      "url": "https://www.sundaramtagore.com/exhibitions/miya-ando-rain-drawings",
-      "image": "https://static-assets.artlogic.net/w_472,h_472,c_limit/exhibit-e/575562f5cfaf34762c8b4568/14e8fb60a9d20f71b5c169ebce9a4382.jpeg",
-      "isPhotography": false,
-      "photoNote": "Drawings on kozo paper with indigo, silver powder, graphite"
     },
     {
       "id": "studio-museum-in-harlem::tone",
@@ -310,17 +288,6 @@
       "photoNote": "Photographic portraits of young people"
     },
     {
-      "id": "hannah-traore-gallery::nonsites-revisited",
-      "galleryId": "hannah-traore-gallery",
-      "title": "Nonsites Revisited",
-      "artists": "James Perkins",
-      "closes": "2026-11-14",
-      "url": "https://hannahtraoregallery.com/exhibition/nonsites-revisited/",
-      "image": "https://hannahtraoregallery.com/wp-content/uploads/2026/09/asnd-1024x550.png",
-      "isPhotography": false,
-      "photoNote": "Weathered silk paintings, sculpture, video, installation"
-    },
-    {
       "id": "el-museo-del-barrio::teddy-sandoval-and-the-butch-gardens-school-of-art",
       "galleryId": "el-museo-del-barrio",
       "title": "Teddy Sandoval and the Butch Gardens School of Art",
@@ -387,33 +354,11 @@
       "photoNote": "Gelatin silver, chromogenic and inkjet prints"
     },
     {
-      "id": "baxter-st-at-camera-club-ny::milk-teeth",
-      "galleryId": "baxter-st-at-camera-club-ny",
-      "title": "Milk Teeth",
-      "artists": "Allie Tsubota",
-      "closes": "2026-11-10",
-      "url": "https://www.baxterst.org/events/milk-teeth/",
-      "image": "https://www.baxterst.org/wp-content/uploads/2026/08/Milk-Teeth_1.jpg",
-      "isPhotography": true,
-      "photoNote": "Photographs, cast silver-teeth sculptures, screen prints"
-    },
-    {
-      "id": "baxter-st-at-camera-club-ny::where-to-from-here",
-      "galleryId": "baxter-st-at-camera-club-ny",
-      "title": "Where To, From Here",
-      "artists": "Azikiwe Mohammed",
-      "closes": "2026-11-10",
-      "url": "https://www.baxterst.org/events/where-to-from-here/",
-      "image": "https://www.baxterst.org/wp-content/uploads/2026/08/outside_re_do-_0256web.jpg",
-      "isPhotography": true,
-      "photoNote": "Polaroid photographs"
-    },
-    {
       "id": "penumbra-foundation::north-north-south",
       "galleryId": "penumbra-foundation",
       "title": "North North South",
       "artists": "Ayda Gragossian",
-      "closes": "2026-11-20",
+      "closes": "2026-11-24",
       "url": "https://www.penumbrafoundation.org/exhibition-space-current",
       "image": "https://images.squarespace-cdn.com/content/v1/55d61c1be4b0cafd401171f5/8f0c1113-dfb1-434f-b5e8-6c30988dbd3c/AydaGragossian_029+Large.jpeg",
       "isPhotography": true,
@@ -666,7 +611,7 @@
       "galleryId": "hauser-wirth",
       "title": "Zeng Fanzhi",
       "artists": "Zeng Fanzhi",
-      "closes": "2027-01-16",
+      "closes": "2027-01-23",
       "url": "https://www.hauserwirth.com/hauser-wirth-exhibitions/zeng-fanzhi-new-york/",
       "image": null,
       "isPhotography": false,
@@ -677,7 +622,7 @@
       "galleryId": "hauser-wirth",
       "title": "Possible Matter",
       "artists": "Cristina Iglesias",
-      "closes": "2027-01-16",
+      "closes": "2027-01-23",
       "url": "https://www.hauserwirth.com/hauser-wirth-exhibitions/cristina-iglesias-possible-matter/",
       "image": null,
       "isPhotography": false,
@@ -728,17 +673,6 @@
       "photoNote": "Artist-designed shirts"
     },
     {
-      "id": "aperture-foundation::splendido-as-seen-by-chris-rhodes",
-      "galleryId": "aperture-foundation",
-      "title": "Splendido, As Seen by Chris Rhodes",
-      "artists": "Chris Rhodes",
-      "closes": "2026-11-15",
-      "url": "https://aperture.org/exhibitions/splendido-as-seen-by-chris-rhodes/",
-      "image": "https://aperture.org/wp-content/uploads/2026/10/Rhodes_601890260008_C-scaled.jpg",
-      "isPhotography": true,
-      "photoNote": "27 photographs"
-    },
-    {
       "id": "aperture-foundation::dashwood-books-at-aperture",
       "galleryId": "aperture-foundation",
       "title": "Dashwood Books at Aperture",
@@ -770,17 +704,6 @@
       "image": "https://clampart.com/wp-content/uploads/2026/10/Platt-Lynes_Tex-Smutley-and-Buddy-Stanley1-680x540.jpg",
       "isPhotography": true,
       "photoNote": "Group show; about 60% photographs"
-    },
-    {
-      "id": "sva-flatiron-project-space::anywhere-everywhere-selections-from-the-peter-j-cohen-collection-of-vernacular-photography",
-      "galleryId": "sva-flatiron-project-space",
-      "title": "Anywhere–Everywhere: Selections from the Peter J. Cohen Collection of Vernacular Photography",
-      "artists": null,
-      "closes": "2026-11-12",
-      "url": "https://sva.edu/events/anywhere-everywhere",
-      "image": "https://assets.sva.edu/cardThumbnail/img-5006-1782133688-1782133753-1782134092.jpg",
-      "isPhotography": true,
-      "photoNote": "Vernacular snapshots and found photographs"
     },
     {
       "id": "leslie-lohman-museum-of-art::props-from-barakei-eikoh-hosoe-and-jason-wee",
@@ -887,7 +810,7 @@
       "title": "Cairo",
       "artists": "Robert H. Colescott",
       "closes": "2026-12-19",
-      "url": "https://gladstonegallery.com/exhibitions/",
+      "url": "https://gladstonegallery.com/exhibit/robert-h-colescott-cairo/",
       "image": null,
       "isPhotography": false,
       "photoNote": "Paintings"
@@ -913,6 +836,138 @@
       "image": "https://static-assets.artlogic.net/w_1320,h_1320,c_limit/exhibit-e/62f52bf90af321abff00fe82/6c78c2b18905b3746466e7c59bbdfbf4.jpeg",
       "isPhotography": false,
       "photoNote": "Paintings, oil studies and a film"
+    },
+    {
+      "id": "pace-gallery::gottlieb-rothko-the-surrealist-years",
+      "galleryId": "pace-gallery",
+      "title": "Gottlieb/Rothko: The Surrealist Years",
+      "artists": "Adolph Gottlieb, Mark Rothko",
+      "closes": "2027-01-09",
+      "url": "https://www.pacegallery.com/exhibitions/rothko-gottlieb-surrealist-years/",
+      "image": "https://www.pacegallery.com/media/images/858525keydRa_Utuohvb3QXuIQMaEhQ.2e16d0ba.fill-1200x630.webp",
+      "isPhotography": false,
+      "photoNote": "Paintings and works on paper"
+    },
+    {
+      "id": "gagosian-gallery::unreal",
+      "galleryId": "gagosian-gallery",
+      "title": "UNREAL",
+      "artists": "Julie Curtiss",
+      "closes": "2026-12-19",
+      "url": "https://gagosian.com/exhibitions/2026/julie-curtiss-unreal/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Paintings"
+    },
+    {
+      "id": "gagosian-gallery::friends-and-legends-the-collection-of-michael-chow",
+      "galleryId": "gagosian-gallery",
+      "title": "Friends and Legends: The Collection of Michael Chow",
+      "artists": null,
+      "closes": "2026-12-22",
+      "url": "https://gagosian.com/exhibitions/2026/friends-and-legends-the-collection-of-michael-chow-new-york/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Collection show of portraits; mainly paintings (site blocked, not confirmed)"
+    },
+    {
+      "id": "hauser-wirth::ux-lam",
+      "galleryId": "hauser-wirth",
+      "title": "UX LAM",
+      "artists": "Harmony Korine",
+      "closes": "2027-01-16",
+      "url": "https://www.hauserwirth.com/hauser-wirth-exhibitions/harmony-korine-ux-lam/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Twelve new paintings"
+    },
+    {
+      "id": "hauser-wirth::jerry-meandering",
+      "galleryId": "hauser-wirth",
+      "title": "Jerry Meandering",
+      "artists": "Mike Kelley",
+      "closes": "2027-01-16",
+      "url": "https://www.hauserwirth.com/hauser-wirth-exhibitions/mike-kelley-jerry-meandering/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Works on paper: prints, drawings and collages"
+    },
+    {
+      "id": "edwynn-houk-gallery::walking-objects-legs-shoes",
+      "galleryId": "edwynn-houk-gallery",
+      "title": "Walking Objects, Legs & Shoes",
+      "artists": "Laurie Simmons",
+      "closes": "2026-12-23",
+      "url": "https://www.houkgallery.com/exhibitions/142-laurie-simmons-walking-objects-legs-shoes-opening-reception-thursday-november-12-6-8pm/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Staged color photographs of costumed objects"
+    },
+    {
+      "id": "metropolitan-museum-of-art::a-long-shadow-postwar-japan-through-the-lens",
+      "galleryId": "metropolitan-museum-of-art",
+      "title": "A Long Shadow: Postwar Japan Through the Lens",
+      "artists": null,
+      "closes": "2027-05-02",
+      "url": "https://www.metmuseum.org/exhibitions/a-long-shadow-postwar-japan-through-the-lens",
+      "image": "https://cdn.sanity.io/images/cctd4ker/production/ba92b0f81c0891038dcd649e7b826df6c280e1a7-5120x2880.jpg?w=600&q=75&auto=format",
+      "isPhotography": true,
+      "photoNote": "Photographs, photobooks and magazines"
+    },
+    {
+      "id": "bronx-documentary-center::wang-s-world-photographs-and-films-of-harvey-wang",
+      "galleryId": "bronx-documentary-center",
+      "title": "Wang's World: Photographs and Films of Harvey Wang",
+      "artists": "Harvey Wang",
+      "closes": "2027-01-10",
+      "url": "https://www.bronxdoc.org/bronx-documentary-center/exhibits/upcoming-exhibits/wang/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Photographs, with some films"
+    },
+    {
+      "id": "gladstone-gallery::jannis-kounellis",
+      "galleryId": "gladstone-gallery",
+      "title": "Jannis Kounellis",
+      "artists": "Jannis Kounellis",
+      "closes": "2026-12-19",
+      "url": "https://gladstonegallery.com/exhibit/jannis-kounellis-2026/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Historical Arte Povera works, 1965–69"
+    },
+    {
+      "id": "gladstone-gallery::je-pense",
+      "galleryId": "gladstone-gallery",
+      "title": "Je Pense",
+      "artists": "Sarah Lucas, Cerith Wyn Evans",
+      "closes": "2027-01-16",
+      "url": "https://gladstonegallery.com/exhibit/sarah-lucas-cerith-wyn-evans-je-pense/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Sculpture and light works"
+    },
+    {
+      "id": "marian-goodman-gallery::nameless",
+      "galleryId": "marian-goodman-gallery",
+      "title": "nameless",
+      "artists": "Nairy Baghramian",
+      "closes": "2027-01-16",
+      "url": "https://www.mariangoodman.com/exhibitions/639-nairy-baghramian-nameless/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Sculpture"
+    },
+    {
+      "id": "sva-flatiron-project-space::andrew-ginzel",
+      "galleryId": "sva-flatiron-project-space",
+      "title": "Andrew Ginzel",
+      "artists": "Andrew Ginzel",
+      "closes": "2027-01-04",
+      "url": "https://sva.edu/events/andrew-ginzel",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "New works; acrylic on wood panel"
     }
   ]
 }
