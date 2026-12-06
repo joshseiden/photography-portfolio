@@ -325,7 +325,7 @@
       "galleryId": "penumbra-foundation",
       "title": "The Eriskay Connection",
       "artists": null,
-      "closes": "ongoing",
+      "closes": "2026-12-31",
       "url": "https://www.penumbrafoundation.org/project-gallery-current",
       "image": "https://images.squarespace-cdn.com/content/v1/55d61c1be4b0cafd401171f5/6c435a1d-8af3-4893-b6eb-79d39777ab36/TEC154_C02.jpg",
       "isPhotography": true,
@@ -629,6 +629,17 @@
       "photoNote": "Two works around Hosoe's Barakei photographs (medium not confirmed on page)"
     },
     {
+      "id": "leslie-lohman-museum-of-art::soft-spaces-sean-desiree-and-shikeith",
+      "galleryId": "leslie-lohman-museum-of-art",
+      "title": "Soft Spaces: Sean Desiree and Shikeith",
+      "artists": "Sean Desiree, Shikeith",
+      "closes": "2027-01-03",
+      "url": "https://leslielohman.org/exhibitions/soft-spaces",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Two-artist installation; Shikeith works partly in photography, share unclear (borderline)"
+    },
+    {
       "id": "jenkins-johnson-projects::wake-up-everybody",
       "galleryId": "jenkins-johnson-projects",
       "title": "Wake Up Everybody",
@@ -877,7 +888,7 @@
       "artists": "Andrew Ginzel",
       "closes": "2027-01-04",
       "url": "https://sva.edu/events/andrew-ginzel",
-      "image": null,
+      "image": "https://assets.sva.edu/cardThumbnail/p25-5-cacophonic-oversight-1782134320-1782134386-1782134399.jpg",
       "isPhotography": false,
       "photoNote": "New works; acrylic on wood panel"
     },
@@ -1107,10 +1118,21 @@
       "title": "Arthur Jafa: I Am Tony",
       "artists": "Arthur Jafa",
       "closes": "2027-01-03",
-      "url": "https://www.newmuseum.org/exhibitions/",
+      "url": "https://www.newmuseum.org/exhibition/arthur-jafa-i-am-tony/",
       "image": null,
       "isPhotography": true,
       "photoNote": "Survey of film, photography, painting and sculpture"
+    },
+    {
+      "id": "new-museum::the-bowery-devil-s-mile",
+      "galleryId": "new-museum",
+      "title": "The Bowery: Devil's Mile",
+      "artists": null,
+      "closes": "2027-01-31",
+      "url": "https://www.newmuseum.org/exhibition/the-bowery-devils-mile/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "History show with Jacob Riis, Weegee, Nan Goldin photographs among artifacts; share unclear (borderline)"
     },
     {
       "id": "new-york-historical-society::marilyn-monroe-centennial-photographs-by-lawrence-schiller",
