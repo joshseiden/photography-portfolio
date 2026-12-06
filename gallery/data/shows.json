@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-12-06",
   "shows": [
     {
       "id": "yancey-richardson-gallery::dark-waves-rising",
@@ -66,17 +66,6 @@
       "image": "https://www.nypl.org/sites-drupal/default/files/styles/2_1_2400/public/2026-08/ForgingAhead_web7%20%281%29.png?h=e1582095&itok=CRh6MP3B",
       "isPhotography": true,
       "photoNote": "Pigment prints by Nona Faustine plus collage and porcelain"
-    },
-    {
-      "id": "bruce-silverstein-gallery::sarah-sense-land-line-blood-memory",
-      "galleryId": "bruce-silverstein-gallery",
-      "title": "Sarah Sense: Land, Line, Blood, Memory",
-      "artists": "Sarah Sense",
-      "closes": "2026-11-21",
-      "url": "https://brucesilverstein.com/exhibitions/241-sarah-sense-land-line-blood-memory/overview/",
-      "image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1113/usr/images/exhibitions/main_image_override/241/sarah-sense_landlinebloodmemory_square-format-flyers-07.jpg",
-      "isPhotography": true,
-      "photoNote": "Photo-weavings from landscape photographs, archival documents, maps"
     },
     {
       "id": "guggenheim-museum::taryn-simon-father-country-i-do-love-you",
@@ -167,6 +156,17 @@
       "photoNote": "Digital chromogenic prints by teen photographers"
     },
     {
+      "id": "studio-museum-in-harlem::dreams-of-this-future-the-collection-of-peggy-cooper-cafritz",
+      "galleryId": "studio-museum-in-harlem",
+      "title": "Dreams of This Future: The Collection of Peggy Cooper Cafritz",
+      "artists": null,
+      "closes": "2027-02-28",
+      "url": "https://www.studiomuseum.org/exhibitions/dreams-of-this-future-the-collection-of-peggy-cooper-cafritz",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Collection show of paintings, photographs (incl. Deana Lawson, Jackie Nickerson), sculpture and textiles"
+    },
+    {
       "id": "pioneer-works::there-s-no-me-without-you",
       "galleryId": "pioneer-works",
       "title": "There's no me without you",
@@ -176,17 +176,6 @@
       "image": "https://cdn.sanity.io/images/vgvol637/production/9757139189a1694c52ee7d64dc13e6ede59a91a2-3000x2250.jpg?w=800",
       "isPhotography": false,
       "photoNote": "Installation, sound, video, found objects"
-    },
-    {
-      "id": "pioneer-works::siphon",
-      "galleryId": "pioneer-works",
-      "title": "Siphon",
-      "artists": "Tuomas A. Laitinen",
-      "closes": "2026-11-22",
-      "url": "https://pioneerworks.org/exhibitions/tuomas-a-laitinen-siphon",
-      "image": "https://cdn.sanity.io/images/vgvol637/production/b2fa60e22f887b1b4410931bb96439cfe4a69570-3000x2250.jpg?w=800",
-      "isPhotography": false,
-      "photoNote": "Multichannel video, blown glass, spatial audio"
     },
     {
       "id": "pioneer-works::child-ren-of-the-bloom",
@@ -321,28 +310,6 @@
       "photoNote": "Mixed group show; photography a minor part"
     },
     {
-      "id": "sva-flatiron-project-space::cybernetic-gems",
-      "galleryId": "sva-flatiron-project-space",
-      "title": "Cybernetic Gems",
-      "artists": null,
-      "closes": "2026-11-23",
-      "url": "https://sva.edu/events/mfa-computer-arts-exhibition-fall-2026",
-      "image": "https://assets.sva.edu/heroImage/la-farge-antoinette-pandemic-portrait-3a-antoinette-la-farge-1792589013-1792589052.jpg",
-      "isPhotography": false,
-      "photoNote": "MFA Computer Arts alumni group show; digital works"
-    },
-    {
-      "id": "benrubi-gallery::love-after-love",
-      "galleryId": "benrubi-gallery",
-      "title": "Love After Love",
-      "artists": "Marta Soul",
-      "closes": "2026-11-25",
-      "url": "https://www.benrubigallery.com/exhibitions/marta-soul-love-after-love",
-      "image": "http://static1.squarespace.com/static/65d4a908ad207c44f92d3c28/65d5b579d528e87f610253e1/6aa1b3207da0e23c85cdfecb/1790194200405/Romance+at+golf+course.jpg?format=1500w",
-      "isPhotography": true,
-      "photoNote": "Staged photography and photographic installations"
-    },
-    {
       "id": "moma::taking-back-our-space-photographic-perspectives",
       "galleryId": "moma",
       "title": "Taking Back Our Space: Photographic Perspectives",
@@ -354,17 +321,6 @@
       "photoNote": "Gelatin silver, chromogenic and inkjet prints"
     },
     {
-      "id": "penumbra-foundation::north-north-south",
-      "galleryId": "penumbra-foundation",
-      "title": "North North South",
-      "artists": "Ayda Gragossian",
-      "closes": "2026-11-24",
-      "url": "https://www.penumbrafoundation.org/exhibition-space-current",
-      "image": "https://images.squarespace-cdn.com/content/v1/55d61c1be4b0cafd401171f5/8f0c1113-dfb1-434f-b5e8-6c30988dbd3c/AydaGragossian_029+Large.jpeg",
-      "isPhotography": true,
-      "photoNote": "Documentary photographs of Los Angeles, from her 2025 photobook"
-    },
-    {
       "id": "penumbra-foundation::the-eriskay-connection",
       "galleryId": "penumbra-foundation",
       "title": "The Eriskay Connection",
@@ -374,6 +330,17 @@
       "image": "https://images.squarespace-cdn.com/content/v1/55d61c1be4b0cafd401171f5/6c435a1d-8af3-4893-b6eb-79d39777ab36/TEC154_C02.jpg",
       "isPhotography": true,
       "photoNote": "Photobooks by the Dutch publisher, shown in a reading room"
+    },
+    {
+      "id": "penumbra-foundation::proof-proof",
+      "galleryId": "penumbra-foundation",
+      "title": "¡Proof Proof!",
+      "artists": "Mark Cáceres, Olive Froman, Jason Hendardy, Aidan Klimenko, Nicolas Mirzayantz, Lori Ordover, Sarah Samaan, William Stith, Daniel Trese, John Waller",
+      "closes": "2027-01-04",
+      "url": "https://www.penumbrafoundation.org/exhibition-space-current",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Photography-based MFA show (University of Hartford) with photobooks"
     },
     {
       "id": "clampart::mark-beard-sargeant-showroom-summer-autumn-2026",
@@ -398,17 +365,6 @@
       "photoNote": "Vintage gelatin silver, fresson and cibachrome prints"
     },
     {
-      "id": "keith-de-lellis-gallery::the-village-people",
-      "galleryId": "keith-de-lellis-gallery",
-      "title": "The Village People",
-      "artists": "Frank Meadow Sutcliffe",
-      "closes": "2026-12-01",
-      "url": "https://www.keithdelellisgallery.com/exhibitions/frank-meadow-sutcliffe",
-      "image": "https://static-assets.artlogic.net/w_960,h_960,c_limit/exhibit-e/5d3084d1a5aa2c507b8b4567/6753ea5e31a6d77707fcaa155907602a.jpeg",
-      "isPhotography": true,
-      "photoNote": "Original albumen prints, one carbon print"
-    },
-    {
       "id": "nyu-gallatin-galleries::ain-t-no-grave-gonna-hold-my-body-down",
       "galleryId": "nyu-gallatin-galleries",
       "title": "Ain't No Grave Gonna Hold My Body Down",
@@ -420,17 +376,6 @@
       "photoNote": "Photographs (Kranitz's and historical) with texts and an essay film"
     },
     {
-      "id": "en-foco::archives-of-the-image-becoming-the-2026-en-foco-fellowship-exhibition",
-      "galleryId": "en-foco",
-      "title": "Archives of the Image Becoming: The 2026 En Foco Fellowship Exhibition",
-      "artists": "Tyler DeHaarte, George \"GNP\" Grullon, Damien Jackson, Jeffrey Jin, Morrison Gong, Omar Soto, Kanishka Puri, Duane Bailey-Castro, Antonia Kuo, Sibyl Montoya, Vasudev Vashisht, Johnny Ramos, Horatio Nguyen, Katherine Miranda, Michael Young",
-      "closes": "2026-11-21",
-      "url": "https://enfoco.org/archives-of-the-image-becoming-the-2026-fellowship-exhibition/",
-      "image": "https://enfoco.org/wp-content/uploads/2026/09/Updated-Fellowship-Graphics-2025-IG-SIZE-2-scaled.png",
-      "isPhotography": true,
-      "photoNote": "Fellowship exhibition of photographic practices"
-    },
-    {
       "id": "pace-gallery::portrait-of-david-byrne",
       "galleryId": "pace-gallery",
       "title": "Portrait of David Byrne",
@@ -440,17 +385,6 @@
       "image": "https://www.pacegallery.com/media/images/PXL_20250407_160501404.PORTRAIT.EDIT.width-2000.webp",
       "isPhotography": false,
       "photoNote": "Stairwell wall drawings; not photography"
-    },
-    {
-      "id": "danziger-gallery::portraits",
-      "galleryId": "danziger-gallery",
-      "title": "Portraits",
-      "artists": "Oliver Wasow",
-      "closes": "2026-11-27",
-      "url": "https://danzigergallery.com/exhibitions/portraits",
-      "image": "https://static-assets.artlogic.net/w_3600,h_3600,c_limit/exhibit-e/5abb9910a09a728e158b4568/529cbd27d5e455115f17f51febf70efe.jpeg",
-      "isPhotography": true,
-      "photoNote": "Archival pigment prints"
     },
     {
       "id": "rick-wester-fine-art::perchance-to-dream-royal-and-noble-bedchambers",
@@ -473,17 +407,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/608c30fb855c215eaae3f215/0fb304a9-66a5-4c23-af9c-ee1e0108094e/0b13e4a8-8174-4a14-8ba8-7a0b861edd1f.jpg",
       "isPhotography": true,
       "photoNote": "Archival pigment prints, some collage"
-    },
-    {
-      "id": "hans-p-kraus-jr::photographs-from-the-collection-of-william-l-schaeffer",
-      "galleryId": "hans-p-kraus-jr",
-      "title": "Photographs from the Collection of William L. Schaeffer",
-      "artists": null,
-      "closes": "2026-11-25",
-      "url": "https://www.sunpictures.com/exhibitions/photographs-from-the-collection-of-william-l-schaeffer",
-      "image": "https://static-assets.artlogic.net/w_1800,h_1000,c_limit/exhibit-e/5f32abc1c8aa2c09558b4567/522bf8fd4bc6812f1d4a39dfccb61174.jpeg",
-      "isPhotography": true,
-      "photoNote": "19th-century photographs incl. albumen prints"
     },
     {
       "id": "sikkema-malloy-jenkins::ouroboros",
@@ -561,17 +484,6 @@
       "image": null,
       "isPhotography": true,
       "photoNote": "Immersive installation of photographic prints and photocollage"
-    },
-    {
-      "id": "soho-photo-gallery::member-pop-up-catching-the-light",
-      "galleryId": "soho-photo-gallery",
-      "title": "Member Pop-Up: Catching the Light",
-      "artists": "Richard Alan Cohen, Joan Lemler, Margaret Fox, Michael Schenker, Viktor Koen, Jorge Monteagudo",
-      "closes": "2026-11-29",
-      "url": "https://www.sohophoto.com/2026/11/01/member-pop-up-catching-the-light/",
-      "image": "https://www.sohophoto.com/wp-content/gallery/2026-1104-members-catching-light/Chimacoff_Alan_02_Bird-House-Alan-Chimacoff.jpg?t=1793580337",
-      "isPhotography": true,
-      "photoNote": "Members group show of photographs"
     },
     {
       "id": "pace-gallery::the-year-of-mud-a-kiss-from-the-butterfly",
@@ -673,17 +585,6 @@
       "photoNote": "Artist-designed shirts"
     },
     {
-      "id": "aperture-foundation::dashwood-books-at-aperture",
-      "galleryId": "aperture-foundation",
-      "title": "Dashwood Books at Aperture",
-      "artists": null,
-      "closes": "ongoing",
-      "url": "https://aperture.org/exhibitions/dashwood-books-at-aperture/",
-      "image": "https://aperture.org/wp-content/uploads/2026/09/Aperture_091526_041-scaled.jpg",
-      "isPhotography": true,
-      "photoNote": "Display of photobooks"
-    },
-    {
       "id": "clampart::sin-pena",
       "galleryId": "clampart",
       "title": "Sin pena",
@@ -704,6 +605,17 @@
       "image": "https://clampart.com/wp-content/uploads/2026/10/Platt-Lynes_Tex-Smutley-and-Buddy-Stanley1-680x540.jpg",
       "isPhotography": true,
       "photoNote": "Group show; about 60% photographs"
+    },
+    {
+      "id": "clampart::other-sides-of-andy",
+      "galleryId": "clampart",
+      "title": "Other Sides of Andy",
+      "artists": "Andy Warhol, Bob Adelman, Christopher Makos, Jimmy DeSana, Meryl Meisler",
+      "closes": "2026-12-23",
+      "url": "https://clampart.com/2026/08/other-sides-of-andy/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Warhol Polaroids and photographs of Warhol"
     },
     {
       "id": "leslie-lohman-museum-of-art::props-from-barakei-eikoh-hosoe-and-jason-wee",
@@ -919,7 +831,7 @@
       "galleryId": "bronx-documentary-center",
       "title": "Wang's World: Photographs and Films of Harvey Wang",
       "artists": "Harvey Wang",
-      "closes": "2027-01-10",
+      "closes": "2027-01-09",
       "url": "https://www.bronxdoc.org/bronx-documentary-center/exhibits/upcoming-exhibits/wang/",
       "image": null,
       "isPhotography": true,
@@ -968,6 +880,248 @@
       "image": null,
       "isPhotography": false,
       "photoNote": "New works; acrylic on wood panel"
+    },
+    {
+      "id": "sva-flatiron-project-space::a-place-called",
+      "galleryId": "sva-flatiron-project-space",
+      "title": "a place called",
+      "artists": null,
+      "closes": "2027-01-05",
+      "url": "https://sva.edu/events/a-place-called",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Student group show; several of the 11 artists show photographs"
+    },
+    {
+      "id": "bruce-silverstein-gallery::elger-esser-where-the-sea-thinks-of-land",
+      "galleryId": "bruce-silverstein-gallery",
+      "title": "Elger Esser | Where the Sea Thinks of Land",
+      "artists": "Elger Esser",
+      "closes": "2027-02-13",
+      "url": "https://brucesilverstein.com/exhibitions/244-elger-esser-where-the-sea-thinks-of/overview/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Thirteen photographs, 2012–2025"
+    },
+    {
+      "id": "benrubi-gallery::lens-on-life-renewed",
+      "galleryId": "benrubi-gallery",
+      "title": "LENS ON LIFE - RENEWED",
+      "artists": null,
+      "closes": "2026-12-23",
+      "url": "https://www.benrubigallery.com/exhibitions/lens-on-life-renewed",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Photographs by eight young New Yorkers from a photography program"
+    },
+    {
+      "id": "soho-photo-gallery::winners-alternative-processes-competition-2026",
+      "galleryId": "soho-photo-gallery",
+      "title": "WINNERS – Alternative Processes Competition 2026",
+      "artists": "Allan Barnes, Cari Antonovich, Sashko Ilov and others",
+      "closes": "2026-12-20",
+      "url": "https://www.sohophoto.com/2026/12/01/2026-alternative-processes-competition-winners-juror-amy-arbus/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Juried alternative-process photography competition"
+    },
+    {
+      "id": "soho-photo-gallery::members-alternative-processes",
+      "galleryId": "soho-photo-gallery",
+      "title": "MEMBERS – Alternative Processes",
+      "artists": null,
+      "closes": "2026-12-20",
+      "url": "https://www.sohophoto.com/2026/12/01/2026-alternative-processes-members-show/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Members' alternative-process photographs"
+    },
+    {
+      "id": "soho-photo-gallery::the-interns-show-means-of-intimacy",
+      "galleryId": "soho-photo-gallery",
+      "title": "The Interns Show – Means of Intimacy",
+      "artists": "Bellen Davis, Selena Huang, Nicholas Korten, Ava Linton, Laila Scarborough-Scharf",
+      "closes": "2026-12-20",
+      "url": "https://www.sohophoto.com/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Interns' photographs (credited as photos)"
+    },
+    {
+      "id": "howard-greenberg-gallery::william-klein-vintage-fashion-1926-2026",
+      "galleryId": "howard-greenberg-gallery",
+      "title": "William Klein Vintage + Fashion + (1926 - 2026)",
+      "artists": "William Klein",
+      "closes": "2027-01-27",
+      "url": "https://www.howardgreenberg.com/exhibitions/200-william-klein-vintage-fashion-1926-2026/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Nearly 50 photographs, 1954 to mid-1960s"
+    },
+    {
+      "id": "baxter-st-at-camera-club-ny::fearfully-and-wonderfully-made",
+      "galleryId": "baxter-st-at-camera-club-ny",
+      "title": "fearfully and wonderfully made",
+      "artists": "Dumebi Malaika Menakaya",
+      "closes": "2027-01-27",
+      "url": "https://www.baxterst.org/events/fearfully-and-wonderfully-made/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Photographs, including a diptych"
+    },
+    {
+      "id": "baxter-st-at-camera-club-ny::nowhere-land",
+      "galleryId": "baxter-st-at-camera-club-ny",
+      "title": "Nowhere Land",
+      "artists": "Jiatong Lu",
+      "closes": "2027-01-27",
+      "url": "https://www.baxterst.org/events/nowhere-land/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Photographs with archival documents and testimony"
+    },
+    {
+      "id": "staley-wise-gallery::hot-shot",
+      "galleryId": "staley-wise-gallery",
+      "title": "Hot Shot!",
+      "artists": "William Helburn",
+      "closes": "2027-01-09",
+      "url": "https://www.staleywise.com/exhibitions-fairs/william-helburn2",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Fashion photographs"
+    },
+    {
+      "id": "staley-wise-gallery::brazil-to-bazaar",
+      "galleryId": "staley-wise-gallery",
+      "title": "Brazil to Bazaar",
+      "artists": "Genevieve Naylor",
+      "closes": "2027-01-09",
+      "url": "https://www.staleywise.com/exhibitions-fairs/genevieve-naylor3",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Fashion and documentary photographs"
+    },
+    {
+      "id": "aperture-foundation::alex-webb-walking-blues",
+      "galleryId": "aperture-foundation",
+      "title": "Alex Webb: Walking Blues",
+      "artists": "Alex Webb",
+      "closes": "2027-01-10",
+      "url": "https://aperture.org/exhibitions/alex-webb-walking-blues/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Color street photographs"
+    },
+    {
+      "id": "sous-les-etoiles-gallery::20th-anniversary-looking-beyond-group-show",
+      "galleryId": "sous-les-etoiles-gallery",
+      "title": "20th Anniversary: Looking Beyond Group Show",
+      "artists": null,
+      "closes": "2026-12-31",
+      "url": "https://www.souslesetoilesgallery.net/exhibitions/20th-anniversary",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Anniversary group show at a photography gallery"
+    },
+    {
+      "id": "deborah-bell-photographs::dag-alveng-the-road-veien-til-dakotah",
+      "galleryId": "deborah-bell-photographs",
+      "title": "Dag Alveng: The Road (Veien til Dakotah)",
+      "artists": "Dag Alveng",
+      "closes": "2027-01-30",
+      "url": "https://www.deborahbellphotographs.com/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Large gelatin silver prints"
+    },
+    {
+      "id": "bienvenu-steinberg-c::mirroring",
+      "galleryId": "bienvenu-steinberg-c",
+      "title": "Mirroring",
+      "artists": "Martí Cormand",
+      "closes": "2026-12-19",
+      "url": "https://www.bsandcgallery.com/exhibitions/marti-cormand9",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Oil paintings on board"
+    },
+    {
+      "id": "sundaram-tagore-gallery::kim-jaeil-between-painting-and-sculpture",
+      "galleryId": "sundaram-tagore-gallery",
+      "title": "Kim Jaeil: Between Painting and Sculpture",
+      "artists": "Kim Jaeil",
+      "closes": "2026-12-19",
+      "url": "https://www.sundaramtagore.com/exhibitions/kim-jaeil-between-painting-and-sculpture",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Works between painting and sculpture"
+    },
+    {
+      "id": "hannah-traore-gallery::heavy-in-white",
+      "galleryId": "hannah-traore-gallery",
+      "title": "Heavy in White",
+      "artists": "Lynn Bianchi",
+      "closes": "2027-01-16",
+      "url": "https://hannahtraoregallery.com/exhibition/heavy-in-white/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Gold-toned infrared black-and-white photographs"
+    },
+    {
+      "id": "the-museum-at-fit::room-of-reflections",
+      "galleryId": "the-museum-at-fit",
+      "title": "Room of Reflections",
+      "artists": null,
+      "closes": "2027-01-03",
+      "url": "https://www.fitnyc.edu/museum/exhibitions/index.php",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "BFA Photography and Related Media junior show, 51 students"
+    },
+    {
+      "id": "bronx-museum-of-the-arts::beyond-the-margins-bronx-museum-teens-activate-the-permanent-collection",
+      "galleryId": "bronx-museum-of-the-arts",
+      "title": "Beyond the Margins: Bronx Museum Teens Activate the Permanent Collection",
+      "artists": null,
+      "closes": "2027-01-03",
+      "url": "https://bronxmuseum.org/exhibition/beyond-the-margins/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Collection show of prints, photographs, paintings and assemblage; lead work a Jamel Shabazz photograph"
+    },
+    {
+      "id": "museum-of-the-city-of-new-york::the-photography-triennial-after-dark",
+      "galleryId": "museum-of-the-city-of-new-york",
+      "title": "The Photography Triennial: After Dark",
+      "artists": null,
+      "closes": "2027-07-25",
+      "url": "https://www.mcny.org/exhibition/photography-triennial-after-dark",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Contemporary photographs of New York nightlife"
+    },
+    {
+      "id": "new-museum::arthur-jafa-i-am-tony",
+      "galleryId": "new-museum",
+      "title": "Arthur Jafa: I Am Tony",
+      "artists": "Arthur Jafa",
+      "closes": "2027-01-03",
+      "url": "https://www.newmuseum.org/exhibitions/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Survey of film, photography, painting and sculpture"
+    },
+    {
+      "id": "new-york-historical-society::marilyn-monroe-centennial-photographs-by-lawrence-schiller",
+      "galleryId": "new-york-historical-society",
+      "title": "Marilyn Monroe Centennial: Photographs by Lawrence Schiller",
+      "artists": "Lawrence Schiller",
+      "closes": "2027-03-28",
+      "url": "https://www.nyhistory.org/exhibitions/current",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "36 photographs of Monroe by Schiller"
     }
   ]
 }
