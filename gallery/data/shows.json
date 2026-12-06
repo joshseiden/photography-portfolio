@@ -162,7 +162,7 @@
       "artists": null,
       "closes": "2027-02-28",
       "url": "https://www.studiomuseum.org/exhibitions/dreams-of-this-future-the-collection-of-peggy-cooper-cafritz",
-      "image": null,
+      "image": "https://studiomuseum.imgix.net/images/DreamsofThisFuture_InstallationView_2.jpg",
       "isPhotography": true,
       "photoNote": "Collection show of paintings, photographs (incl. Deana Lawson, Jackie Nickerson), sculpture and textiles"
     },
@@ -338,7 +338,7 @@
       "artists": "Mark Cáceres, Olive Froman, Jason Hendardy, Aidan Klimenko, Nicolas Mirzayantz, Lori Ordover, Sarah Samaan, William Stith, Daniel Trese, John Waller",
       "closes": "2027-01-04",
       "url": "https://www.penumbrafoundation.org/exhibition-space-current",
-      "image": null,
+      "image": "http://static1.squarespace.com/static/55d61c1be4b0cafd401171f5/t/6b148a107184997db96965e1/1796508176325/proofproofpnbr_photopost.jpg?format=1500w",
       "isPhotography": true,
       "photoNote": "Photography-based MFA show (University of Hartford) with photobooks"
     },
@@ -613,7 +613,7 @@
       "artists": "Andy Warhol, Bob Adelman, Christopher Makos, Jimmy DeSana, Meryl Meisler",
       "closes": "2026-12-23",
       "url": "https://clampart.com/2026/08/other-sides-of-andy/",
-      "image": null,
+      "image": "https://clampart.com/wp-content/uploads/2026/08/Makos_1-framed-1200-472x550.jpg",
       "isPhotography": true,
       "photoNote": "Warhol Polaroids and photographs of Warhol"
     },
@@ -888,7 +888,7 @@
       "artists": null,
       "closes": "2027-01-05",
       "url": "https://sva.edu/events/a-place-called",
-      "image": null,
+      "image": "https://assets.sva.edu/heroImage/event-page-thumbnail-image-1794256116-1794256171.jpg",
       "isPhotography": true,
       "photoNote": "Student group show; several of the 11 artists show photographs"
     },
@@ -899,7 +899,7 @@
       "artists": "Elger Esser",
       "closes": "2027-02-13",
       "url": "https://brucesilverstein.com/exhibitions/244-elger-esser-where-the-sea-thinks-of/overview/",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1113/usr/images/exhibitions/main_image_override/244/elger-dec-2026_square-format-flyers-01.jpg",
       "isPhotography": true,
       "photoNote": "Thirteen photographs, 2012–2025"
     },
@@ -910,7 +910,7 @@
       "artists": null,
       "closes": "2026-12-23",
       "url": "https://www.benrubigallery.com/exhibitions/lens-on-life-renewed",
-      "image": null,
+      "image": "http://static1.squarespace.com/static/65d4a908ad207c44f92d3c28/65d5b579d528e87f610253e1/6af8adcd33223a451b5c5638/1795543690899/unnamed.jpg?format=1500w",
       "isPhotography": true,
       "photoNote": "Photographs by eight young New Yorkers from a photography program"
     },
@@ -921,7 +921,7 @@
       "artists": "Allan Barnes, Cari Antonovich, Sashko Ilov and others",
       "closes": "2026-12-20",
       "url": "https://www.sohophoto.com/2026/12/01/2026-alternative-processes-competition-winners-juror-amy-arbus/",
-      "image": null,
+      "image": "https://www.sohophoto.com/wp-content/gallery/2026_1202-alt-pro-comp/01_Barnes_Untitled-Neptune-Haze-2012.jpg?t=1796148134",
       "isPhotography": true,
       "photoNote": "Juried alternative-process photography competition"
     },
@@ -932,7 +932,7 @@
       "artists": null,
       "closes": "2026-12-20",
       "url": "https://www.sohophoto.com/2026/12/01/2026-alternative-processes-members-show/",
-      "image": null,
+      "image": "https://www.sohophoto.com/wp-content/gallery/2026_1202-alt-pro-members/cache/06_Eshbaugh_Meditative-Moment-1.jpg-nggid0512383-ngg0dyn-236x960-00f0w010c010r110f110r010t010.jpg?t=1796327908",
       "isPhotography": true,
       "photoNote": "Members' alternative-process photographs"
     },
@@ -954,7 +954,7 @@
       "artists": "William Klein",
       "closes": "2027-01-27",
       "url": "https://www.howardgreenberg.com/exhibitions/200-william-klein-vintage-fashion-1926-2026/",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite2559/usr/images/exhibitions/main_image_override/200/pf101459.jpg",
       "isPhotography": true,
       "photoNote": "Nearly 50 photographs, 1954 to mid-1960s"
     },
@@ -976,7 +976,7 @@
       "artists": "Jiatong Lu",
       "closes": "2027-01-27",
       "url": "https://www.baxterst.org/events/nowhere-land/",
-      "image": null,
+      "image": "https://www.baxterst.org/wp-content/uploads/2026/10/Julias-Medications-Over-Ten-Years-Acra-New-York-2-1024x768.jpg",
       "isPhotography": true,
       "photoNote": "Photographs with archival documents and testimony"
     },
@@ -987,7 +987,7 @@
       "artists": "William Helburn",
       "closes": "2027-01-09",
       "url": "https://www.staleywise.com/exhibitions-fairs/william-helburn2",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_1200,h_1200,c_limit/exhibit-e/5be3258ca5aa2c1c768b4567/bb42ad2a0495a49d0f0f14c9c41ac6c0.png",
       "isPhotography": true,
       "photoNote": "Fashion photographs"
     },
@@ -998,7 +998,7 @@
       "artists": "Genevieve Naylor",
       "closes": "2027-01-09",
       "url": "https://www.staleywise.com/exhibitions-fairs/genevieve-naylor3",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_1200,h_1200,c_limit/exhibit-e/5be3258ca5aa2c1c768b4567/9e1f82f1d61c18807772d8c06fe9c583.png",
       "isPhotography": true,
       "photoNote": "Fashion and documentary photographs"
     },
@@ -1009,7 +1009,7 @@
       "artists": "Alex Webb",
       "closes": "2027-01-10",
       "url": "https://aperture.org/exhibitions/alex-webb-walking-blues/",
-      "image": null,
+      "image": "https://aperture.org/wp-content/uploads/2026/10/Webb-Blues_013-HR.jpg",
       "isPhotography": true,
       "photoNote": "Color street photographs"
     },
@@ -1020,7 +1020,7 @@
       "artists": null,
       "closes": "2026-12-31",
       "url": "https://www.souslesetoilesgallery.net/exhibitions/20th-anniversary",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_3600,h_3600,c_limit/exhibit-e/554a25b407a72cfb3b763dad/b3ae66e4d7557743e3719309975c8204.jpeg",
       "isPhotography": true,
       "photoNote": "Anniversary group show at a photography gallery"
     },
@@ -1042,7 +1042,7 @@
       "artists": "Martí Cormand",
       "closes": "2026-12-19",
       "url": "https://www.bsandcgallery.com/exhibitions/marti-cormand9",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_3600,h_3600,c_limit/exhibit-e/53c468fda9aa2c93028b4568/8b3bcc8ef68efb5bcaf2e473d255092c.jpeg",
       "isPhotography": false,
       "photoNote": "Oil paintings on board"
     },
@@ -1053,7 +1053,7 @@
       "artists": "Kim Jaeil",
       "closes": "2026-12-19",
       "url": "https://www.sundaramtagore.com/exhibitions/kim-jaeil-between-painting-and-sculpture",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_680,h_520,c_lfill/exhibit-e/575562f5cfaf34762c8b4568/dbd93fd55d58d091676ec03881b85430.jpeg",
       "isPhotography": false,
       "photoNote": "Works between painting and sculpture"
     },
@@ -1064,7 +1064,7 @@
       "artists": "Lynn Bianchi",
       "closes": "2027-01-16",
       "url": "https://hannahtraoregallery.com/exhibition/heavy-in-white/",
-      "image": null,
+      "image": "https://hannahtraoregallery.com/wp-content/uploads/2026/11/asnfan-01-1024x550.png",
       "isPhotography": true,
       "photoNote": "Gold-toned infrared black-and-white photographs"
     },
@@ -1075,7 +1075,7 @@
       "artists": null,
       "closes": "2027-01-03",
       "url": "https://www.fitnyc.edu/museum/exhibitions/index.php",
-      "image": null,
+      "image": "https://www.fitnyc.edu/museum/images/room-of-reflections-mfit-isabel-marshall.jpg",
       "isPhotography": true,
       "photoNote": "BFA Photography and Related Media junior show, 51 students"
     },
@@ -1086,7 +1086,7 @@
       "artists": null,
       "closes": "2027-01-03",
       "url": "https://bronxmuseum.org/exhibition/beyond-the-margins/",
-      "image": null,
+      "image": "https://bronxmuseum.org/wp-content/uploads/2026/08/2013.30.17-scaled.jpg",
       "isPhotography": true,
       "photoNote": "Collection show of prints, photographs, paintings and assemblage; lead work a Jamel Shabazz photograph"
     },
@@ -1097,7 +1097,7 @@
       "artists": null,
       "closes": "2027-07-25",
       "url": "https://www.mcny.org/exhibition/photography-triennial-after-dark",
-      "image": null,
+      "image": "https://www.mcny.org/sites/default/files/styles/mcny_open_graph/public/Triennial-0097-Nordeman_Banner.jpg?h=246e5f75&itok=0j3ksis-",
       "isPhotography": true,
       "photoNote": "Contemporary photographs of New York nightlife"
     },
