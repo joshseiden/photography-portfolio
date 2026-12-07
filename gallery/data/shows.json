@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "shows": [
     {
       "id": "yancey-richardson-gallery::dark-waves-rising",
@@ -123,17 +123,6 @@
       "photoNote": "Large black-and-white photographs of coal towers, plus color grid"
     },
     {
-      "id": "leica-gallery-new-york::les-fincher-behind-the-scenes-of-laurie-anderson-s-home-of-the-brave",
-      "galleryId": "leica-gallery-new-york",
-      "title": "Les Fincher: Behind the Scenes of Laurie Anderson's Home of the Brave",
-      "artists": "Les Fincher",
-      "closes": "2026-12-06",
-      "url": "https://leicacamerausa.com/leica-gallery-new-york/",
-      "image": null,
-      "isPhotography": true,
-      "photoNote": "Vintage and modern photographic prints shot on Leica film cameras"
-    },
-    {
       "id": "studio-museum-in-harlem::tone",
       "galleryId": "studio-museum-in-harlem",
       "title": "Tone",
@@ -193,7 +182,7 @@
       "galleryId": "pioneer-works",
       "title": "Dead Gods",
       "artists": "Jemila MacEwan",
-      "closes": "2027-02-28",
+      "closes": "2027-02-01",
       "url": "https://pioneerworks.org/on-view/jemila-macewan-dead-gods",
       "image": "https://cdn.sanity.io/images/vgvol637/production/75af262ba9e45d646053cc848ccdf38c5cfd324d-2250x3000.jpg?w=800",
       "isPhotography": false,
@@ -464,6 +453,17 @@
       "photoNote": "Albumen and vintage gelatin silver prints"
     },
     {
+      "id": "queens-museum::demonstrate",
+      "galleryId": "queens-museum",
+      "title": "Demonstrate",
+      "artists": "Sonia Boyce",
+      "closes": "2027-02-07",
+      "url": "https://queensmuseum.org/exhibition/sonia-boyce-demonstrate/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Borderline: installation of videos, wallpaper prints and photographs"
+    },
+    {
       "id": "moma::photography-and-language",
       "galleryId": "moma",
       "title": "Photography and Language",
@@ -473,6 +473,17 @@
       "image": null,
       "isPhotography": true,
       "photoNote": "Collection gallery of 1970s photo-and-text works"
+    },
+    {
+      "id": "moma::brancusi-the-artist-and-his-studio",
+      "galleryId": "moma",
+      "title": "Brancusi: The Artist and His Studio",
+      "artists": "Constantin Brancusi",
+      "closes": "2027-02-27",
+      "url": "https://www.moma.org/calendar/exhibitions/5910",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Borderline: sculpture show that includes Brancusi's own studio photographs and films"
     },
     {
       "id": "brooklyn-museum::mika-ninagawa-feel-the-flow-ers",
@@ -523,7 +534,7 @@
       "galleryId": "hauser-wirth",
       "title": "Zeng Fanzhi",
       "artists": "Zeng Fanzhi",
-      "closes": "2027-01-23",
+      "closes": "2027-01-16",
       "url": "https://www.hauserwirth.com/hauser-wirth-exhibitions/zeng-fanzhi-new-york/",
       "image": null,
       "isPhotography": false,
@@ -534,7 +545,7 @@
       "galleryId": "hauser-wirth",
       "title": "Possible Matter",
       "artists": "Cristina Iglesias",
-      "closes": "2027-01-23",
+      "closes": "2027-01-16",
       "url": "https://www.hauserwirth.com/hauser-wirth-exhibitions/cristina-iglesias-possible-matter/",
       "image": null,
       "isPhotography": false,
@@ -572,17 +583,6 @@
       "image": "https://whitecolumns.org/wp-content/uploads/exhibitions/2025.TheSames_-Clair-Watson-768x770.jpg",
       "isPhotography": false,
       "photoNote": "Paintings"
-    },
-    {
-      "id": "white-columns::shop-artists-who-do-shirts",
-      "galleryId": "white-columns",
-      "title": "SHOP: Artists Who Do Shirts",
-      "artists": null,
-      "closes": "2026-12-19",
-      "url": "https://whitecolumns.org/exhibitions/shop-artists-who-do-shirts/",
-      "image": "https://whitecolumns.org/wp-content/uploads/exhibitions//AR00056_10-768x609.jpg",
-      "isPhotography": false,
-      "photoNote": "Artist-designed shirts"
     },
     {
       "id": "clampart::sin-pena",
@@ -660,6 +660,17 @@
       "image": "https://www.filepicker.io/api/file/IQiDehd3SCiFzzIYVccp",
       "isPhotography": true,
       "photoNote": "Gelatin silver and digital photographs"
+    },
+    {
+      "id": "moma-ps1::teresa-margolles-en-el-lugar-de-los-hechos-at-the-scene",
+      "galleryId": "moma-ps1",
+      "title": "Teresa Margolles: En el lugar de los hechos (At the Scene)",
+      "artists": "Teresa Margolles",
+      "closes": "2027-02-08",
+      "url": "https://www.momaps1.org/en/programs/760-teresa-margolles",
+      "image": "https://d1tcycker2ppj.cloudfront.net/resize=width:2048,fit:max/9FJheywScuy5PvDndpzi",
+      "isPhotography": true,
+      "photoNote": "Borderline: sculptures, photographs and video; photography share unclear"
     },
     {
       "id": "david-zwirner::yoshitomo-nara",
@@ -794,6 +805,17 @@
       "photoNote": "Collection show of portraits; mainly paintings (site blocked, not confirmed)"
     },
     {
+      "id": "gagosian-gallery::meine-schule",
+      "galleryId": "gagosian-gallery",
+      "title": "Meine Schule",
+      "artists": "Georg Baselitz",
+      "closes": "2027-01-23",
+      "url": "https://gagosian.com/exhibitions/2026/georg-baselitz-meine-schule/",
+      "image": null,
+      "isPhotography": false,
+      "photoNote": "Paintings and a sculpture"
+    },
+    {
       "id": "hauser-wirth::ux-lam",
       "galleryId": "hauser-wirth",
       "title": "UX LAM",
@@ -843,8 +865,8 @@
       "title": "Wang's World: Photographs and Films of Harvey Wang",
       "artists": "Harvey Wang",
       "closes": "2027-01-09",
-      "url": "https://www.bronxdoc.org/bronx-documentary-center/exhibits/upcoming-exhibits/wang/",
-      "image": null,
+      "url": "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/",
+      "image": "https://www.bronxdoc.org/wp-content/uploads/2026/10/Lightnin-Hopkins-Clifton-Chenier-Honeyboy-Edwards-NYC-1979-by-Harvey-Wang.jpg",
       "isPhotography": true,
       "photoNote": "Photographs, with some films"
     },
@@ -1117,7 +1139,7 @@
       "galleryId": "new-museum",
       "title": "Arthur Jafa: I Am Tony",
       "artists": "Arthur Jafa",
-      "closes": "2027-01-03",
+      "closes": "2027-01-04",
       "url": "https://www.newmuseum.org/exhibition/arthur-jafa-i-am-tony/",
       "image": null,
       "isPhotography": true,
@@ -1128,7 +1150,7 @@
       "galleryId": "new-museum",
       "title": "The Bowery: Devil's Mile",
       "artists": null,
-      "closes": "2027-01-31",
+      "closes": "2027-01-18",
       "url": "https://www.newmuseum.org/exhibition/the-bowery-devils-mile/",
       "image": null,
       "isPhotography": true,
