@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "shows": [
     {
       "id": "yancey-richardson-gallery::dark-waves-rising",
@@ -33,17 +33,6 @@
       "image": "https://gagosian.com/media/images/exhibitions/2026/bea-scaccia-groomed/u_NyDi70b98H_1200x1200.jpg",
       "isPhotography": false,
       "photoNote": "Paintings (gesso, acrylic, airbrush, oil)"
-    },
-    {
-      "id": "gagosian-gallery::i-am-plane-image",
-      "galleryId": "gagosian-gallery",
-      "title": "I Am Plane Image",
-      "artists": "Brice Marden",
-      "closes": "2026-12-12",
-      "url": "https://gagosian.com/exhibitions/2026/brice-marden-i-am-plane-image/",
-      "image": "https://gagosian.com/media/images/exhibitions/2026/brice-marden-i-am-plane-image/M1qEe-RD9T88_1200x1200.jpg",
-      "isPhotography": false,
-      "photoNote": "Paintings survey"
     },
     {
       "id": "metropolitan-museum-of-art::chasing-clouds",
@@ -112,17 +101,6 @@
       "photoNote": "Group show of movie-theater photographs (Sugimoto, Margolies, Schiff, Holmes)"
     },
     {
-      "id": "robert-mann-gallery::jeff-brouws-silent-monoliths",
-      "galleryId": "robert-mann-gallery",
-      "title": "Jeff Brouws: Silent Monoliths",
-      "artists": "Jeff Brouws",
-      "closes": "2026-12-12",
-      "url": "https://robertmann.com/jeff-brouws",
-      "image": "https://images.squarespace-cdn.com/content/v1/51009644e4b0aea0734361ca/1793126841779-XJ4OK4VSP7BL5963RJMH/w-Coaling+tower+%2367+%28looking+west%29+Vickers%2C+Virginia+2014.jpg",
-      "isPhotography": true,
-      "photoNote": "Large black-and-white photographs of coal towers, plus color grid"
-    },
-    {
       "id": "studio-museum-in-harlem::tone",
       "galleryId": "studio-museum-in-harlem",
       "title": "Tone",
@@ -154,28 +132,6 @@
       "image": "https://studiomuseum.imgix.net/images/DreamsofThisFuture_InstallationView_2.jpg",
       "isPhotography": true,
       "photoNote": "Collection show of paintings, photographs (incl. Deana Lawson, Jackie Nickerson), sculpture and textiles"
-    },
-    {
-      "id": "pioneer-works::there-s-no-me-without-you",
-      "galleryId": "pioneer-works",
-      "title": "There's no me without you",
-      "artists": "Finnegan Shannon, with Joselia Rebekah Hughes, Ariana Martinez, Alex Dolores Salerno",
-      "closes": "2026-12-20",
-      "url": "https://pioneerworks.org/exhibitions/finnegan-shannon-there-is-no-me-without-you",
-      "image": "https://cdn.sanity.io/images/vgvol637/production/9757139189a1694c52ee7d64dc13e6ede59a91a2-3000x2250.jpg?w=800",
-      "isPhotography": false,
-      "photoNote": "Installation, sound, video, found objects"
-    },
-    {
-      "id": "pioneer-works::child-ren-of-the-bloom",
-      "galleryId": "pioneer-works",
-      "title": "Child/ren of the Bloom",
-      "artists": "LaJuné McMillian",
-      "closes": "2026-12-20",
-      "url": "https://pioneerworks.org/exhibitions/lajune-mcmillian-child-ren-of-the-bloom",
-      "image": "https://cdn.sanity.io/images/vgvol637/production/7cc6fc92a80a8fc656208c0c2fd17f851b8ae085-3000x2250.jpg?w=800",
-      "isPhotography": false,
-      "photoNote": "Interactive video installation, holographic displays, beaded embroidery"
     },
     {
       "id": "pioneer-works::dead-gods",
@@ -275,28 +231,6 @@
       "image": null,
       "isPhotography": true,
       "photoNote": "Photography, painting, drawing, collage; mixed-media show"
-    },
-    {
-      "id": "bric-house::johan-orellana-remnants-of-forking-paths",
-      "galleryId": "bric-house",
-      "title": "Johan Orellana: Remnants of Forking Paths",
-      "artists": "Johan Orellana",
-      "closes": "2026-12-12",
-      "url": "https://bricartsmedia.org/exhibition/johan-orellana-remnants-of-forking-paths/",
-      "image": "https://bricartsmedia.org/wp-content/uploads/2026/09/JVO5187-V1-1024x1024.jpg",
-      "isPhotography": true,
-      "photoNote": "Photography and mixed-media collage with family snapshots"
-    },
-    {
-      "id": "bric-house::from-the-briclab-works-from-the-2025-26-artist-residencies",
-      "galleryId": "bric-house",
-      "title": "From the BRIClab: Works from the 2025-26 Artist Residencies",
-      "artists": "Amadi Williams, Aika Akhmetova, Brandon Follick, Camila Galaz, Dr. Evilletown, Ghazal Ghazi, Juan \"Wamoo\" Alvarez, Leo Pontius, Mauricio Delfín, Nate Dorr, Yolanda Hoskey",
-      "closes": "2026-12-12",
-      "url": "https://bricartsmedia.org/exhibition/from-the-briclab-works-from-the-2025-26-artist-residencies/",
-      "image": "https://bricartsmedia.org/wp-content/uploads/2023/09/bric-press-release.jpg",
-      "isPhotography": false,
-      "photoNote": "Mixed group show; photography a minor part"
     },
     {
       "id": "moma::taking-back-our-space-photographic-perspectives",
@@ -420,17 +354,6 @@
       "photoNote": "Cyanotype photograms and collaged archival pigment prints (back galleries)"
     },
     {
-      "id": "higher-pictures-generation::river-s-dream-2010-2020",
-      "galleryId": "higher-pictures-generation",
-      "title": "River's Dream, 2010-2020",
-      "artists": "Curran Hatleberg",
-      "closes": "2026-12-12",
-      "url": "https://higherpictures.com/exhibitions/curran-hatleberg-rivers-dream/",
-      "image": "https://higherpictures.com/wp-content/uploads/2026/10/RD_01.jpg",
-      "isPhotography": true,
-      "photoNote": "Pigment prints"
-    },
-    {
       "id": "ubu-gallery::edmund-kesting-1892-1970",
       "galleryId": "ubu-gallery",
       "title": "Edmund Kesting (1892-1970)",
@@ -512,7 +435,7 @@
       "galleryId": "pace-gallery",
       "title": "Boxes and Reconstructions",
       "artists": "Lucas Samaras",
-      "closes": "2027-01-23",
+      "closes": "2026-12-19",
       "url": "https://www.pacegallery.com/exhibitions/lucas-samaras-boxes-reconstructions/",
       "image": "https://www.pacegallery.com/media/images/588488keyYV8_qZnm0MUgtkuHpCMSRA.2e16d0ba.fill-1200x630.webp",
       "isPhotography": false,
@@ -671,17 +594,6 @@
       "image": "https://d1tcycker2ppj.cloudfront.net/resize=width:2048,fit:max/9FJheywScuy5PvDndpzi",
       "isPhotography": true,
       "photoNote": "Borderline: sculptures, photographs and video; photography share unclear"
-    },
-    {
-      "id": "david-zwirner::yoshitomo-nara",
-      "galleryId": "david-zwirner",
-      "title": "Yoshitomo Nara",
-      "artists": "Yoshitomo Nara",
-      "closes": "2026-12-12",
-      "url": "https://www.davidzwirner.com/exhibitions/2026/yoshitomo-nara",
-      "image": "https://cdn.sanity.io/images/juzvn5an/release-adp/74092f28c1a70ef4cdee8844b3746cb827dfbd3c-3000x1688.jpg?bg=ffffff&w=1200&h=630&fit=fill&crop=entropy&auto=format",
-      "isPhotography": false,
-      "photoNote": "Paintings and works on paper"
     },
     {
       "id": "david-zwirner::sospiro",
@@ -1166,6 +1078,28 @@
       "image": null,
       "isPhotography": true,
       "photoNote": "36 photographs of Monroe by Schiller"
+    },
+    {
+      "id": "keith-de-lellis-gallery::candid-cameras-icons-intrusions-and-the-birth-of-paparazzi-culture",
+      "galleryId": "keith-de-lellis-gallery",
+      "title": "Candid Cameras: Icons, Intrusions, and the Birth of Paparazzi Culture",
+      "artists": null,
+      "closes": "2027-01-29",
+      "url": "https://www.keithdelellisgallery.com/exhibitions/candid-cameras",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Group show of vintage press and paparazzi photographs; gelatin silver prints"
+    },
+    {
+      "id": "leica-gallery-new-york::les-fincher-behind-the-scenes-of-laurie-anderson-s-home-of-the-brave",
+      "galleryId": "leica-gallery-new-york",
+      "title": "Les Fincher: Behind the Scenes of Laurie Anderson's Home of the Brave",
+      "artists": "Les Fincher",
+      "closes": "2027-12-06",
+      "url": "https://leica-camera.com/en-US/leica-galleries/leica-gallery-new-york",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Photographs shot on Leica film cameras"
     }
   ]
 }
