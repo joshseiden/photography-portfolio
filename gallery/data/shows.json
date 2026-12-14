@@ -1086,7 +1086,7 @@
       "artists": null,
       "closes": "2027-01-29",
       "url": "https://www.keithdelellisgallery.com/exhibitions/candid-cameras",
-      "image": null,
+      "image": "https://static-assets.artlogic.net/w_960,h_960,c_limit/exhibit-e/5d3084d1a5aa2c507b8b4567/b3922660c2dd32971f9eb5a739773b7f.jpeg",
       "isPhotography": true,
       "photoNote": "Group show of vintage press and paparazzi photographs; gelatin silver prints"
     },
@@ -1097,7 +1097,7 @@
       "artists": "Les Fincher",
       "closes": "2027-12-06",
       "url": "https://leica-camera.com/en-US/leica-galleries/leica-gallery-new-york",
-      "image": null,
+      "image": "https://leica-camera.com/sites/default/files/styles/meta_tag_image/public/2024-10/Leica_NY_Meatpacking-2-Edit_3840x2560_0.jpg?h=d1c29592&itok=nJiPtqcf",
       "isPhotography": true,
       "photoNote": "Photographs shot on Leica film cameras"
     }
