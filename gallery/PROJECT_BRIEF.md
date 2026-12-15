@@ -24,15 +24,17 @@ A **toolbar** sits under the header in both modes.
 
 ### Plan mode (default)
 - Toolbar: a **Where** button ("All NYC ▾", or the chosen borough/neighborhood with its color dot, plus × to clear), a **Closing soon** toggle, and a count with "n in your visit" (a link to Walk)
-- The **Where menu** is a bottom sheet on the phone and a dropdown on desktop: All NYC; each borough with its neighborhoods as colored chips with counts; then **Show**: Photography / Not photography / Hidden. Picking a place applies it and closes the menu
+- The **Where menu** is a bottom sheet on the phone and a dropdown on desktop: All NYC; each borough with its neighborhoods as colored chips with counts; then **Show**: Photography / Not photography / Hidden / Seen. Picking a place applies it and closes the menu
 - Shows are grouped by neighborhood, **south → north** within each borough (Manhattan, Brooklyn, Queens, Bronx, Staten Island)
 - Phone: full-width 3:2 cards with text overlaid at the bottom. Desktop (≥900px): a grid of the same cards
+- **Shows marked Seen leave Plan's lists** (Dec 15 2026). They're in the **Seen** view, which is also the history: every show ever marked Seen, open or closed, newest first, grouped by the month it was marked ("Date not recorded" last, for marks made before Dec 15 2026). Each card has **Unmark**; Where applies, Closing soon doesn't (the toggle is hidden there). A still-open show opens its usual detail; a closed one opens a short record (gallery, when seen, when it closed, show page)
+- "n in your visit" counts only saved shows not yet seen
 - No "My Visit" filter in Plan (moved to Walk). The ◇ on a card still adds it to the visit
 - Tapping a card opens the Detail overlay
 
 ### Walk mode
 - Toolbar: **List | Map**, the same Closing soon toggle (one setting shared by both modes), and "n to see"
-- **List:** saved shows grouped by neighborhood, unseen first; each row has closing date and Mark Seen. Seen shows stay, faded, so they can be undone
+- **List:** saved shows grouped by neighborhood, unseen first; each row has closing date and Mark Seen. Seen shows stay here, faded, so they can be undone mid-walk (unlike Plan, Dec 15 2026)
 - **Map:** full-screen Leaflet map (Esri Dark Gray Canvas + labels, no API key). One pin per **location**; several saved shows at one location share a pin with a count
 - Closing soon filters both the list and the pins
 
@@ -144,9 +146,14 @@ Saved / seen / hidden are keyed **per show**, not per gallery, so a gallery's ne
     "saved": ["<showKey>", ...],
     "seen": ["<showKey>", ...],
     "hidden": [{ "key": "<showKey>", "gallery": "<name>", "title": "<title>", "at": "<ISO timestamp>" }, ...],
+    "seenLog": [{ "key": "<showKey>", "galleryId", "gallery", "location", "neighborhood", "title", "artist",
+                  "opens", "closes", "image", "url", "lat", "lng", "at": "<ISO timestamp> | null" }, ...],
     "updatedAt": "<ISO timestamp>"
   }
   ```
+- **`seenLog` (seen history, Dec 15 2026):** one record per Seen mark, so a show stays in the history after it leaves `shows.json`. Sent as an optional `record` on the `seen` op; `unseen` removes key and record. `seen` stays a plain key list, so older pages keep working. `at` is the exact time of the mark (kept to the second, with `galleryId` and coordinates, so a future photo diary can match phone photos by time and place); a back-fill sends `at: null` and the server never lets that overwrite a known time. `opens` is always null for now (the data has no opening date). Fields are strings ≤ 1000 chars or null; `lat`/`lng` numbers or null.
+- **Back-fill:** Seen marks without a record get one on load (any device; the op is idempotent), from the current data if the show is still listed, else from `data/show-archive.json`: a one-time snapshot of every show listed since Oct 25 2026, built from the git history of `shows.json` by `scripts/build_show_archive.py` (not maintained by the refresh). The page fetches it only when it needs it.
+- **Tests:** `node --test netlify/tests/gallery-state.test.mjs` (fake in-memory store).
   `hidden` carries `gallery`/`title` (not just the key) so a hide survives the show rotating out of `shows.json` and so the weekly refresh can match it back up without rejoining against historical data.
 - **Local mirror:** the browser keeps the same shape in `localStorage['gallery-state']`, plus an ops queue in `localStorage['gallery-pending']` for whatever hasn't been confirmed by the server yet. The personal sync key lives in `localStorage['gallery-key']`.
 
@@ -253,6 +260,9 @@ This repo, its Netlify site and the domain are shared with Josh's photography po
 | Nov 7 2026 | Layout v2 (PR #13): filters move into a Where menu (bottom sheet on phone, dropdown on desktop); "My Visit" leaves Plan; Walk gets List \| Map; Closing soon is a toolbar toggle in both modes | Josh's review of prototype v1: a persistent sidebar or chip strip is wrong for this use; the strip was worst on the phone. My Visit belongs to walking |
 | Nov 7 2026 | Desktop (≥900px): card grid; detail as a right-hand drawer | Use the width on the laptop, where crawls are planned |
 | Nov 7 2026 | Every neighborhood gets a color, grouped by borough; neighborhoods listed south → north | No more grey neighborhoods; geographic order matches walking (Josh) |
+| Dec 15 2026 | Seen shows leave Plan; a Seen view in the Where menu is also the history (all marks, open or closed, by month); Walk keeps seen shows faded; "n in your visit" counts unseen only | Josh changed his mind on showing seen shows. One view for undo and history rather than a separate page |
+| Dec 15 2026 | Seen marks store a record (`seenLog`) with the exact mark time, gallery id and coordinates; old marks back-filled from git history | Seen keys alone can't be listed once a show closes. Timestamp + place leave room for a future photo diary (backlog) |
+| Dec 15 2026 | `seenLog` is additive beside the `seen` key list | Previews share the live sync store; the live page and function must keep working until the merge |
 | Nov 7 2026 | Multiple locations: page support only (`locations` + `locationId`), no data yet | Real spaces get added with the next venue batch; the refresh then learns to set `locationId` |
 | Oct 28 2026 | Clean-up 1: `/gallery/*.md` files return a forced 404 on the live site; `HANDOFF-build-1.md` removed from the repo (copy in Josh's Dropbox archive) | The brief describes tokens, the sync key's env var name and the infrastructure; no reason for it to be public. Finished handoffs are history |
 
