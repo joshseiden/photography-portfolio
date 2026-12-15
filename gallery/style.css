@@ -865,3 +865,14 @@ body.layout-desktop .walk-list-view { padding: 0 max(24px, calc((100% - 760px) /
 
 /* Sync control now sits under the tagline. */
 .header-top .sync-control { padding: 8px 0 0; }
+
+/* ─── Seen view = history (2026-12-15) ─── */
+.seen-month-header .neighborhood-inner { padding-left: 14px; }
+.seen-hood {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: 'Bebas Neue', sans-serif; font-size: 12px; letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.7); margin-bottom: 6px;
+}
+.seen-hood .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.show-card.seen-history .card-close-date.seen-status { font-size: 14px; }
+.show-card.seen-history .card-close-label { white-space: nowrap; }

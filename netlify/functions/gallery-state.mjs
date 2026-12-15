@@ -21,8 +21,16 @@ const MAX_STRING_LEN = 200;
 const VALID_OPS = new Set(["save", "unsave", "seen", "unseen", "hide", "unhide"]);
 
 function emptyState() {
-  return { saved: [], seen: [], hidden: [], updatedAt: null };
+  return { saved: [], seen: [], hidden: [], seenLog: [], updatedAt: null };
 }
+
+// Seen history (2026-12-15). A "seen" op may carry `record`: what the show
+// was, so it can still be listed after it leaves shows.json, plus the exact
+// time it was marked (`at`, null when back-filled and unknown). Records live
+// in `seenLog`, beside the plain `seen` key list, which is unchanged so older
+// copies of the page keep working.
+const RECORD_STRINGS = ["galleryId", "gallery", "location", "neighborhood", "title", "artist", "opens", "closes", "image", "url", "at"];
+const MAX_RECORD_STRING_LEN = 1000;
 
 function isValidKeyString(v) {
   return typeof v === "string" && v.length > 0 && v.length <= MAX_STRING_LEN;
@@ -37,6 +45,10 @@ function validateOps(ops) {
     if (!op || typeof op !== "object") return "each op must be an object";
     if (!VALID_OPS.has(op.op)) return `invalid op "${op.op}"`;
     if (!isValidKeyString(op.key)) return "op.key must be a string ≤ 200 chars";
+    if (op.op === "seen" && op.record !== undefined) {
+      const err = validateRecord(op.record);
+      if (err) return err;
+    }
     if (op.op === "hide") {
       if (!isValidKeyString(op.gallery)) return "hide op.gallery must be a string ≤ 200 chars";
       if (!isValidKeyString(op.title)) return "hide op.title must be a string ≤ 200 chars";
@@ -45,12 +57,36 @@ function validateOps(ops) {
   return null;
 }
 
+function validateRecord(r) {
+  if (!r || typeof r !== "object" || Array.isArray(r)) return "seen op.record must be an object";
+  for (const f of RECORD_STRINGS) {
+    const v = r[f];
+    if (v === undefined || v === null) continue;
+    if (typeof v !== "string" || v.length > MAX_RECORD_STRING_LEN) return `record.${f} must be a string ≤ ${MAX_RECORD_STRING_LEN} chars`;
+  }
+  for (const f of ["lat", "lng"]) {
+    const v = r[f];
+    if (v === undefined || v === null) continue;
+    if (typeof v !== "number" || !Number.isFinite(v)) return `record.${f} must be a number`;
+  }
+  if (!isValidKeyString(r.title)) return "record.title must be a string ≤ 200 chars";
+  return null;
+}
+
+function cleanRecord(key, r) {
+  const out = { key };
+  for (const f of RECORD_STRINGS) out[f] = typeof r[f] === "string" ? r[f] : null;
+  for (const f of ["lat", "lng"]) out[f] = typeof r[f] === "number" ? r[f] : null;
+  return out;
+}
+
 // Applies ops in order to state. Pure and idempotent — safe to re-run the
 // same op twice (e.g. a retried flush after a dropped response).
 function applyOps(state, ops) {
   const saved = new Set(state.saved);
   const seen = new Set(state.seen);
   const hidden = new Map(state.hidden.map((h) => [h.key, h]));
+  const seenLog = new Map((state.seenLog || []).map((r) => [r.key, r]));
 
   for (const op of ops) {
     switch (op.op) {
@@ -60,11 +96,20 @@ function applyOps(state, ops) {
       case "unsave":
         saved.delete(op.key);
         break;
-      case "seen":
+      case "seen": {
         seen.add(op.key);
+        if (op.record) {
+          const rec = cleanRecord(op.key, op.record);
+          const prev = seenLog.get(op.key);
+          // A back-fill (no time) never wipes a known mark time.
+          if (prev && prev.at && !rec.at) rec.at = prev.at;
+          seenLog.set(op.key, rec);
+        }
         break;
+      }
       case "unseen":
         seen.delete(op.key);
+        seenLog.delete(op.key);
         break;
       case "hide":
         hidden.set(op.key, { key: op.key, gallery: op.gallery, title: op.title, at: new Date().toISOString() });
@@ -79,6 +124,7 @@ function applyOps(state, ops) {
     saved: [...saved],
     seen: [...seen],
     hidden: [...hidden.values()],
+    seenLog: [...seenLog.values()],
     updatedAt: new Date().toISOString(),
   };
 }
@@ -152,4 +198,4 @@ export default async (request) => {
   return handleRequest(request, { store, galleryKey: process.env.GALLERY_KEY });
 };
 
-export { handleRequest, applyOps, validateOps, emptyState };
+export { handleRequest, applyOps, validateOps, validateRecord, emptyState };
