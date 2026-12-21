@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "shows": [
-    {
-      "id": "yancey-richardson-gallery::dark-waves-rising",
-      "galleryId": "yancey-richardson-gallery",
-      "title": "Dark Waves Rising",
-      "artists": "Karen Gunderson",
-      "closes": "2026-12-19",
-      "url": "https://yanceyrichardson.com/exhibitions/karen-gunderson",
-      "image": "https://static-assets.artlogic.net/w_3600,h_3600,c_limit/exhibit-e/55f7ef8984184eba568b4568/a7b3308051b8e21f12d6f10d77967fea.jpeg",
-      "isPhotography": false,
-      "photoNote": "Oil on linen paintings"
-    },
-    {
-      "id": "yancey-richardson-gallery::flowering",
-      "galleryId": "yancey-richardson-gallery",
-      "title": "Flowering",
-      "artists": "Sharon Core",
-      "closes": "2026-12-19",
-      "url": "https://yanceyrichardson.com/exhibitions/sharon-core5",
-      "image": "https://static-assets.artlogic.net/w_3600,h_3600,c_limit/exhibit-e/55f7ef8984184eba568b4568/f7a7e9ef096ca3fafd6c5f7812fba097.jpeg",
-      "isPhotography": true,
-      "photoNote": "Archival pigment prints"
-    },
     {
       "id": "gagosian-gallery::groomed",
       "galleryId": "gagosian-gallery",
@@ -55,6 +33,17 @@
       "image": "https://www.nypl.org/sites-drupal/default/files/styles/2_1_2400/public/2026-08/ForgingAhead_web7%20%281%29.png?h=e1582095&itok=CRh6MP3B",
       "isPhotography": true,
       "photoNote": "Pigment prints by Nona Faustine plus collage and porcelain"
+    },
+    {
+      "id": "schomburg-center-for-research-in-black-culture::sacred-winds-the-breath-of-the-revolution",
+      "galleryId": "schomburg-center-for-research-in-black-culture",
+      "title": "Sacred Winds: The Breath of the Revolution",
+      "artists": null,
+      "closes": "2027-05-01",
+      "url": "https://nypl.org/events/exhibitions/sacred-winds-breath-revolution",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Borderline: Junior Scholars show about fans; archival materials, paintings and photography"
     },
     {
       "id": "guggenheim-museum::taryn-simon-father-country-i-do-love-you",
@@ -288,17 +277,6 @@
       "photoNote": "Vintage gelatin silver, fresson and cibachrome prints"
     },
     {
-      "id": "nyu-gallatin-galleries::ain-t-no-grave-gonna-hold-my-body-down",
-      "galleryId": "nyu-gallatin-galleries",
-      "title": "Ain't No Grave Gonna Hold My Body Down",
-      "artists": "Stacy Kranitz",
-      "closes": "2026-12-15",
-      "url": "https://wp.nyu.edu/gallatingalleries/stacy-kranitz-aint-no-grave-gonna-hold-my-body-down/",
-      "image": "https://wp.nyu.edu/gallatingalleries/files/2026/07/SK-ANBGHMBD_01-1024x667.png",
-      "isPhotography": true,
-      "photoNote": "Photographs (Kranitz's and historical) with texts and an essay film"
-    },
-    {
       "id": "pace-gallery::portrait-of-david-byrne",
       "galleryId": "pace-gallery",
       "title": "Portrait of David Byrne",
@@ -330,28 +308,6 @@
       "image": "https://images.squarespace-cdn.com/content/v1/608c30fb855c215eaae3f215/0fb304a9-66a5-4c23-af9c-ee1e0108094e/0b13e4a8-8174-4a14-8ba8-7a0b861edd1f.jpg",
       "isPhotography": true,
       "photoNote": "Archival pigment prints, some collage"
-    },
-    {
-      "id": "sikkema-malloy-jenkins::ouroboros",
-      "galleryId": "sikkema-malloy-jenkins",
-      "title": "Ouroboros",
-      "artists": "Heidi Lau",
-      "closes": "2026-12-19",
-      "url": "https://www.smjny.com/ex20261030heidilau",
-      "image": "https://static1.squarespace.com/static/677f394b27135f5effb7ee38/t/6ad3d00dc953f004c3ea51be/1789840973394/MP+23715+detail+1.jpg?format=1500w",
-      "isPhotography": false,
-      "photoNote": "Hand-built ceramic sculpture"
-    },
-    {
-      "id": "sikkema-malloy-jenkins::new-work",
-      "galleryId": "sikkema-malloy-jenkins",
-      "title": "New Work",
-      "artists": "Erin Shirreff",
-      "closes": "2026-12-19",
-      "url": "https://www.smjny.com/ex20261030erinshirreff",
-      "image": "https://static1.squarespace.com/static/677f394b27135f5effb7ee38/t/6ad7bcfa2f17d50e5a3c3589/1789840973394/MP+23715+detail+1.jpg?format=1500w",
-      "isPhotography": true,
-      "photoNote": "Cyanotype photograms and collaged archival pigment prints (back galleries)"
     },
     {
       "id": "ubu-gallery::edmund-kesting-1892-1970",
@@ -420,28 +376,6 @@
       "photoNote": "Immersive installation of photographic prints and photocollage"
     },
     {
-      "id": "pace-gallery::the-year-of-mud-a-kiss-from-the-butterfly",
-      "galleryId": "pace-gallery",
-      "title": "the year of mud (a kiss from the butterfly)",
-      "artists": "Li Hei Di",
-      "closes": "2026-12-19",
-      "url": "https://www.pacegallery.com/exhibitions/li-hei-di-the-year-of-mud/",
-      "image": "https://www.pacegallery.com/media/images/LHD_010926_002a.2e16d0ba.fill-1200x630.png",
-      "isPhotography": false,
-      "photoNote": "Paintings"
-    },
-    {
-      "id": "pace-gallery::boxes-and-reconstructions",
-      "galleryId": "pace-gallery",
-      "title": "Boxes and Reconstructions",
-      "artists": "Lucas Samaras",
-      "closes": "2026-12-19",
-      "url": "https://www.pacegallery.com/exhibitions/lucas-samaras-boxes-reconstructions/",
-      "image": "https://www.pacegallery.com/media/images/588488keyYV8_qZnm0MUgtkuHpCMSRA.2e16d0ba.fill-1200x630.webp",
-      "isPhotography": false,
-      "photoNote": "Box sculptures and sewn-fabric Reconstructions"
-    },
-    {
       "id": "pace-gallery::transition",
       "galleryId": "pace-gallery",
       "title": "TRANSITION",
@@ -484,28 +418,6 @@
       "image": null,
       "isPhotography": false,
       "photoNote": "Mosaics, suspended sculptures and a film"
-    },
-    {
-      "id": "white-columns::satellites-are-out-tonight",
-      "galleryId": "white-columns",
-      "title": "SATELLITES ARE OUT TONIGHT",
-      "artists": "Marc Hundley",
-      "closes": "2026-12-19",
-      "url": "https://whitecolumns.org/exhibitions/marc-hundley/",
-      "image": "https://whitecolumns.org/wp-content/uploads/exhibitions//we-got-beat-up_jpeg-768x956.jpg",
-      "isPhotography": false,
-      "photoNote": "Printed text works and T-shirts"
-    },
-    {
-      "id": "white-columns::re-assembled",
-      "galleryId": "white-columns",
-      "title": "Re-Assembled",
-      "artists": "Claire Watson",
-      "closes": "2026-12-19",
-      "url": "https://whitecolumns.org/exhibitions/claire-watson/",
-      "image": "https://whitecolumns.org/wp-content/uploads/exhibitions/2025.TheSames_-Clair-Watson-768x770.jpg",
-      "isPhotography": false,
-      "photoNote": "Paintings"
     },
     {
       "id": "clampart::sin-pena",
@@ -563,17 +475,6 @@
       "photoNote": "Two-artist installation; Shikeith works partly in photography, share unclear (borderline)"
     },
     {
-      "id": "jenkins-johnson-projects::wake-up-everybody",
-      "galleryId": "jenkins-johnson-projects",
-      "title": "Wake Up Everybody",
-      "artists": "David C. Driskell",
-      "closes": "2026-12-19",
-      "url": "https://www.jenkinsjohnsongallery.com/exhibitions/100-david-driskell-wake-up-everybody/",
-      "image": "https://www.jenkinsjohnsongallery.com/custom_images/1200x630c/usr/images/press/main_image/items/2e/2ef8e7c25f2a41e2a2fc537484b69385/jenkins-johnson_10-1-26_011.jpg",
-      "isPhotography": false,
-      "photoNote": "Paintings and works on paper"
-    },
-    {
       "id": "moma-ps1::masao-gozu-windows-and-bars",
       "galleryId": "moma-ps1",
       "title": "Masao Gozu: Windows and Bars",
@@ -594,17 +495,6 @@
       "image": "https://d1tcycker2ppj.cloudfront.net/resize=width:2048,fit:max/9FJheywScuy5PvDndpzi",
       "isPhotography": true,
       "photoNote": "Borderline: sculptures, photographs and video; photography share unclear"
-    },
-    {
-      "id": "david-zwirner::sospiro",
-      "galleryId": "david-zwirner",
-      "title": "Sospiro",
-      "artists": "Jem Perucchini",
-      "closes": "2026-12-19",
-      "url": "https://www.davidzwirner.com/exhibitions/2026/jem-perucchini",
-      "image": "https://cdn.sanity.io/images/juzvn5an/release-adp/a34a3e98fd4121063dbe3e6381b605772907bc11-3000x1688.jpg?bg=ffffff&w=1200&h=630&fit=fill&crop=entropy&auto=format",
-      "isPhotography": false,
-      "photoNote": "Paintings"
     },
     {
       "id": "matthew-marks-gallery::sculpture",
@@ -640,39 +530,6 @@
       "photoNote": "Drawings"
     },
     {
-      "id": "luhring-augustine::stacks",
-      "galleryId": "luhring-augustine",
-      "title": "STACKS",
-      "artists": "Jason Moran",
-      "closes": "2026-12-19",
-      "url": "https://luhringaugustine.com/exhibitions/jason-moran3",
-      "image": "https://static-assets.artlogic.net/w_1000,h_1000,c_limit/exhibit-e/556d89b2cfaf3421548b4568/de29fd011acc7c16b88c1d655ebe6f12.jpeg",
-      "isPhotography": false,
-      "photoNote": "Works on paper, sculpture and video"
-    },
-    {
-      "id": "gladstone-gallery::cairo",
-      "galleryId": "gladstone-gallery",
-      "title": "Cairo",
-      "artists": "Robert H. Colescott",
-      "closes": "2026-12-19",
-      "url": "https://gladstonegallery.com/exhibit/robert-h-colescott-cairo/",
-      "image": "https://images.ctfassets.net/cmz556ev1x99/1r0UfIhTPvFWO5jsn4MCGy/872386e50d3c9e8ed9e4cffa319c26d3/RC_BGG26_install_1_5x4.jpg?w=1200&h=630&fit=fill",
-      "isPhotography": false,
-      "photoNote": "Paintings"
-    },
-    {
-      "id": "jack-shainman-gallery::by-the-time-the-rain-comes-we-will-be-home",
-      "galleryId": "jack-shainman-gallery",
-      "title": "By the time the rain comes, we will be home",
-      "artists": "Donyel Ivy-Royal",
-      "closes": "2026-12-19",
-      "url": "https://jackshainman.com/exhibitions/donyel_ivyroyal_by_the_time_the_rain_comes_we_will_be_home",
-      "image": "https://jackshainman.com/uploads/17400174/1793895457761/261105_JSHA_001_RUSH_crop_LR-800-0x61x2000x1335_q85.jpg",
-      "isPhotography": false,
-      "photoNote": "Oil paintings, ink drawings and an installation"
-    },
-    {
       "id": "sean-kelly-gallery::what-the-light-becomes",
       "galleryId": "sean-kelly-gallery",
       "title": "What the Light Becomes",
@@ -693,17 +550,6 @@
       "image": "https://www.pacegallery.com/media/images/858525keydRa_Utuohvb3QXuIQMaEhQ.2e16d0ba.fill-1200x630.webp",
       "isPhotography": false,
       "photoNote": "Paintings and works on paper"
-    },
-    {
-      "id": "gagosian-gallery::unreal",
-      "galleryId": "gagosian-gallery",
-      "title": "UNREAL",
-      "artists": "Julie Curtiss",
-      "closes": "2026-12-19",
-      "url": "https://gagosian.com/exhibitions/2026/julie-curtiss-unreal/",
-      "image": "https://gagosian.com/media/images/exhibitions/2026/julie-curtiss-un-real/KE07oeYi7ofv_1200x1200.jpg",
-      "isPhotography": false,
-      "photoNote": "Paintings"
     },
     {
       "id": "gagosian-gallery::friends-and-legends-the-collection-of-michael-chow",
@@ -754,7 +600,7 @@
       "galleryId": "edwynn-houk-gallery",
       "title": "Walking Objects, Legs & Shoes",
       "artists": "Laurie Simmons",
-      "closes": "2026-12-23",
+      "closes": "2027-01-09",
       "url": "https://www.houkgallery.com/exhibitions/142-laurie-simmons-walking-objects-legs-shoes-opening-reception-thursday-november-12-6-8pm/",
       "image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-houkgallery/usr/images/exhibitions/main_image_override/142/laurie-simmons-walking-house-black-white-another-view-1989-6-.jpg",
       "isPhotography": true,
@@ -781,17 +627,6 @@
       "image": "https://www.bronxdoc.org/wp-content/uploads/2026/10/Lightnin-Hopkins-Clifton-Chenier-Honeyboy-Edwards-NYC-1979-by-Harvey-Wang.jpg",
       "isPhotography": true,
       "photoNote": "Photographs, with some films"
-    },
-    {
-      "id": "gladstone-gallery::jannis-kounellis",
-      "galleryId": "gladstone-gallery",
-      "title": "Jannis Kounellis",
-      "artists": "Jannis Kounellis",
-      "closes": "2026-12-19",
-      "url": "https://gladstonegallery.com/exhibit/jannis-kounellis-2026/",
-      "image": "https://images.ctfassets.net/cmz556ev1x99/46UexGM45Qx5BPqqYPRJhX/e6e8dbeb45ac83bc497e4bc0f8d64a12/113_Untitled__1973_Photograph_of_the_artist___1___1_.jpg?w=1200&h=630&fit=fill",
-      "isPhotography": false,
-      "photoNote": "Historical Arte Povera works, 1965–69"
     },
     {
       "id": "gladstone-gallery::je-pense",
@@ -858,39 +693,6 @@
       "image": "http://static1.squarespace.com/static/65d4a908ad207c44f92d3c28/65d5b579d528e87f610253e1/6af8adcd33223a451b5c5638/1795543690899/unnamed.jpg?format=1500w",
       "isPhotography": true,
       "photoNote": "Photographs by eight young New Yorkers from a photography program"
-    },
-    {
-      "id": "soho-photo-gallery::winners-alternative-processes-competition-2026",
-      "galleryId": "soho-photo-gallery",
-      "title": "WINNERS – Alternative Processes Competition 2026",
-      "artists": "Allan Barnes, Cari Antonovich, Sashko Ilov and others",
-      "closes": "2026-12-20",
-      "url": "https://www.sohophoto.com/2026/12/01/2026-alternative-processes-competition-winners-juror-amy-arbus/",
-      "image": "https://www.sohophoto.com/wp-content/gallery/2026_1202-alt-pro-comp/01_Barnes_Untitled-Neptune-Haze-2012.jpg?t=1796148134",
-      "isPhotography": true,
-      "photoNote": "Juried alternative-process photography competition"
-    },
-    {
-      "id": "soho-photo-gallery::members-alternative-processes",
-      "galleryId": "soho-photo-gallery",
-      "title": "MEMBERS – Alternative Processes",
-      "artists": null,
-      "closes": "2026-12-20",
-      "url": "https://www.sohophoto.com/2026/12/01/2026-alternative-processes-members-show/",
-      "image": "https://www.sohophoto.com/wp-content/gallery/2026_1202-alt-pro-members/cache/06_Eshbaugh_Meditative-Moment-1.jpg-nggid0512383-ngg0dyn-236x960-00f0w010c010r110f110r010t010.jpg?t=1796327908",
-      "isPhotography": true,
-      "photoNote": "Members' alternative-process photographs"
-    },
-    {
-      "id": "soho-photo-gallery::the-interns-show-means-of-intimacy",
-      "galleryId": "soho-photo-gallery",
-      "title": "The Interns Show – Means of Intimacy",
-      "artists": "Bellen Davis, Selena Huang, Nicholas Korten, Ava Linton, Laila Scarborough-Scharf",
-      "closes": "2026-12-20",
-      "url": "https://www.sohophoto.com/",
-      "image": null,
-      "isPhotography": true,
-      "photoNote": "Interns' photographs (credited as photos)"
     },
     {
       "id": "howard-greenberg-gallery::william-klein-vintage-fashion-1926-2026",
@@ -981,28 +783,6 @@
       "photoNote": "Large gelatin silver prints"
     },
     {
-      "id": "bienvenu-steinberg-c::mirroring",
-      "galleryId": "bienvenu-steinberg-c",
-      "title": "Mirroring",
-      "artists": "Martí Cormand",
-      "closes": "2026-12-19",
-      "url": "https://www.bsandcgallery.com/exhibitions/marti-cormand9",
-      "image": "https://static-assets.artlogic.net/w_3600,h_3600,c_limit/exhibit-e/53c468fda9aa2c93028b4568/8b3bcc8ef68efb5bcaf2e473d255092c.jpeg",
-      "isPhotography": false,
-      "photoNote": "Oil paintings on board"
-    },
-    {
-      "id": "sundaram-tagore-gallery::kim-jaeil-between-painting-and-sculpture",
-      "galleryId": "sundaram-tagore-gallery",
-      "title": "Kim Jaeil: Between Painting and Sculpture",
-      "artists": "Kim Jaeil",
-      "closes": "2026-12-19",
-      "url": "https://www.sundaramtagore.com/exhibitions/kim-jaeil-between-painting-and-sculpture",
-      "image": "https://static-assets.artlogic.net/w_680,h_520,c_lfill/exhibit-e/575562f5cfaf34762c8b4568/dbd93fd55d58d091676ec03881b85430.jpeg",
-      "isPhotography": false,
-      "photoNote": "Works between painting and sculpture"
-    },
-    {
       "id": "hannah-traore-gallery::heavy-in-white",
       "galleryId": "hannah-traore-gallery",
       "title": "Heavy in White",
@@ -1091,15 +871,26 @@
       "photoNote": "Group show of vintage press and paparazzi photographs; gelatin silver prints"
     },
     {
-      "id": "leica-gallery-new-york::les-fincher-behind-the-scenes-of-laurie-anderson-s-home-of-the-brave",
-      "galleryId": "leica-gallery-new-york",
-      "title": "Les Fincher: Behind the Scenes of Laurie Anderson's Home of the Brave",
-      "artists": "Les Fincher",
-      "closes": "2027-12-06",
-      "url": "https://leica-camera.com/en-US/leica-galleries/leica-gallery-new-york",
-      "image": "https://leica-camera.com/sites/default/files/styles/meta_tag_image/public/2024-10/Leica_NY_Meatpacking-2-Edit_3840x2560_0.jpg?h=d1c29592&itok=nJiPtqcf",
+      "id": "higher-pictures-generation::river-s-dream-2010-2020",
+      "galleryId": "higher-pictures-generation",
+      "title": "River’s Dream, 2010–2020",
+      "artists": "Curran Hatleberg",
+      "closes": "2026-12-23",
+      "url": "https://higherpictures.com/exhibitions/curran-hatleberg-rivers-dream/",
+      "image": "https://higherpictures.com/wp-content/uploads/2026/10/CurranHatleberg-0178.jpg",
       "isPhotography": true,
-      "photoNote": "Photographs shot on Leica film cameras"
+      "photoNote": "Pigment prints"
+    },
+    {
+      "id": "dashwood-projects::nude-calendars",
+      "galleryId": "dashwood-projects",
+      "title": "Nude Calendars",
+      "artists": "Lara Verheijden",
+      "closes": "2027-01-25",
+      "url": "https://dashwoodprojects.com/lara-verheijden",
+      "image": "https://freight.cargo.site/w/1200/i/D3271705693439232839843280322902/27-NYC-calendar-preview-1-copy.jpg",
+      "isPhotography": true,
+      "photoNote": "Staged nude portrait photographs from the 2027 calendars; prints"
     }
   ]
 }
