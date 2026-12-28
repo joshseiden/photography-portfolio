@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "shows": [
-    {
-      "id": "gagosian-gallery::groomed",
-      "galleryId": "gagosian-gallery",
-      "title": "Groomed",
-      "artists": "Bea Scaccia",
-      "closes": "2026-12-23",
-      "url": "https://gagosian.com/exhibitions/2026/bea-scaccia-groomed/",
-      "image": "https://gagosian.com/media/images/exhibitions/2026/bea-scaccia-groomed/u_NyDi70b98H_1200x1200.jpg",
-      "isPhotography": false,
-      "photoNote": "Paintings (gesso, acrylic, airbrush, oil)"
-    },
     {
       "id": "metropolitan-museum-of-art::chasing-clouds",
       "galleryId": "metropolitan-museum-of-art",
@@ -55,17 +44,6 @@
       "image": "https://www.guggenheim.org/wp-content/uploads/2025/10/TarynSimon_FatherCountry-exh_ph022-LARGE-JPG-scaled.jpg",
       "isPhotography": true,
       "photoNote": "Photographs, text, video and sculpture"
-    },
-    {
-      "id": "ryan-lee-gallery::cin-matique",
-      "galleryId": "ryan-lee-gallery",
-      "title": "Cinématique",
-      "artists": "Gideon Rubin, Luis Baylón, Martine Gutierrez",
-      "closes": "2026-12-23",
-      "url": "https://ryanleegallery.com/exhibitions/cinematique/",
-      "image": "https://ryanleegallery.com/wp-content/uploads/2026/10/Rubin-Yellow-Kimono.jpg",
-      "isPhotography": true,
-      "photoNote": "Rubin paintings paired with B&W photographs by Baylón (gelatin silver) and Gutierrez (inkjet/C-prints)"
     },
     {
       "id": "jewish-museum::focus-gallery-hannah-altman-not-a-circle-but-a-spiral",
@@ -365,6 +343,17 @@
       "photoNote": "Borderline: sculpture show that includes Brancusi's own studio photographs and films"
     },
     {
+      "id": "moma::a-little-gallery-of-the-photo-secession",
+      "galleryId": "moma",
+      "title": "A Little Gallery of the Photo-Secession",
+      "artists": null,
+      "closes": "ongoing",
+      "url": "https://www.moma.org/calendar/galleries/5859",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Collection gallery of Photo-Secession photographs (Gallery 504)"
+    },
+    {
       "id": "brooklyn-museum::mika-ninagawa-feel-the-flow-ers",
       "galleryId": "brooklyn-museum",
       "title": "Mika Ninagawa: Feel the Flow(ers)",
@@ -420,39 +409,6 @@
       "photoNote": "Mosaics, suspended sculptures and a film"
     },
     {
-      "id": "clampart::sin-pena",
-      "galleryId": "clampart",
-      "title": "Sin pena",
-      "artists": "Jean Paul Mallozzi-Diaz",
-      "closes": "2026-12-23",
-      "url": "https://clampart.com/2026/10/sin-pena/",
-      "image": "https://clampart.com/wp-content/uploads/2026/10/Mallozzi_TheHours-1200-441x550.jpg",
-      "isPhotography": false,
-      "photoNote": "Paintings and ceramics"
-    },
-    {
-      "id": "clampart::studio-nudes",
-      "galleryId": "clampart",
-      "title": "Studio Nudes",
-      "artists": null,
-      "closes": "2026-12-23",
-      "url": "https://clampart.com/2026/10/studio-nudes/",
-      "image": "https://clampart.com/wp-content/uploads/2026/10/Platt-Lynes_Tex-Smutley-and-Buddy-Stanley1-680x540.jpg",
-      "isPhotography": true,
-      "photoNote": "Group show; about 60% photographs"
-    },
-    {
-      "id": "clampart::other-sides-of-andy",
-      "galleryId": "clampart",
-      "title": "Other Sides of Andy",
-      "artists": "Andy Warhol, Bob Adelman, Christopher Makos, Jimmy DeSana, Meryl Meisler",
-      "closes": "2026-12-23",
-      "url": "https://clampart.com/2026/08/other-sides-of-andy/",
-      "image": "https://clampart.com/wp-content/uploads/2026/08/Makos_1-framed-1200-472x550.jpg",
-      "isPhotography": true,
-      "photoNote": "Warhol Polaroids and photographs of Warhol"
-    },
-    {
       "id": "leslie-lohman-museum-of-art::props-from-barakei-eikoh-hosoe-and-jason-wee",
       "galleryId": "leslie-lohman-museum-of-art",
       "title": "PROPS from Barakei: Eikoh Hosoe and Jason Wee",
@@ -461,7 +417,7 @@
       "url": "https://leslielohman.org/exhibitions/props-two-works-with-jason-wee-and-eikoh-hosoe",
       "image": "https://leslielohman.org/web/app/templates/uploads/http%3A//34.217.207.249/templates/uploads/Hosoe-2015.569.5.jpg",
       "isPhotography": true,
-      "photoNote": "Two works around Hosoe's Barakei photographs (medium not confirmed on page)"
+      "photoNote": "Hosoe's Barakei photographs (gelatin silver) and photobooks, with Wee's sculptural installation"
     },
     {
       "id": "leslie-lohman-museum-of-art::soft-spaces-sean-desiree-and-shikeith",
@@ -530,17 +486,6 @@
       "photoNote": "Drawings"
     },
     {
-      "id": "sean-kelly-gallery::what-the-light-becomes",
-      "galleryId": "sean-kelly-gallery",
-      "title": "What the Light Becomes",
-      "artists": "Kehinde Wiley",
-      "closes": "2026-12-23",
-      "url": "https://www.skny.com/exhibitions/kehinde-wiley3",
-      "image": "https://static-assets.artlogic.net/w_1320,h_1320,c_limit/exhibit-e/62f52bf90af321abff00fe82/6c78c2b18905b3746466e7c59bbdfbf4.jpeg",
-      "isPhotography": false,
-      "photoNote": "Paintings, oil studies and a film"
-    },
-    {
       "id": "pace-gallery::gottlieb-rothko-the-surrealist-years",
       "galleryId": "pace-gallery",
       "title": "Gottlieb/Rothko: The Surrealist Years",
@@ -556,11 +501,11 @@
       "galleryId": "gagosian-gallery",
       "title": "Friends and Legends: The Collection of Michael Chow",
       "artists": null,
-      "closes": "2026-12-22",
+      "closes": "2027-01-30",
       "url": "https://gagosian.com/exhibitions/2026/friends-and-legends-the-collection-of-michael-chow-new-york/",
       "image": "https://gagosian.com/media/images/exhibitions/2026/friends-and-legends-the-collection-of-michael-chow-new-york/CyE0Apb5BMxT_1200x1200.jpg",
       "isPhotography": false,
-      "photoNote": "Collection show of portraits; mainly paintings (site blocked, not confirmed)"
+      "photoNote": "Portraits of Michael Chow by Basquiat, Haring, Hockney, Warhol and others; mainly paintings"
     },
     {
       "id": "gagosian-gallery::meine-schule",
@@ -682,17 +627,6 @@
       "image": "https://static-assets.artlogic.net/w_1200,h_630,c_fill,f_auto,fl_lossy,q_auto/ws-artlogicwebsite1113/usr/images/exhibitions/main_image_override/244/elger-dec-2026_square-format-flyers-01.jpg",
       "isPhotography": true,
       "photoNote": "Thirteen photographs, 2012–2025"
-    },
-    {
-      "id": "benrubi-gallery::lens-on-life-renewed",
-      "galleryId": "benrubi-gallery",
-      "title": "LENS ON LIFE - RENEWED",
-      "artists": null,
-      "closes": "2026-12-23",
-      "url": "https://www.benrubigallery.com/exhibitions/lens-on-life-renewed",
-      "image": "http://static1.squarespace.com/static/65d4a908ad207c44f92d3c28/65d5b579d528e87f610253e1/6af8adcd33223a451b5c5638/1795543690899/unnamed.jpg?format=1500w",
-      "isPhotography": true,
-      "photoNote": "Photographs by eight young New Yorkers from a photography program"
     },
     {
       "id": "howard-greenberg-gallery::william-klein-vintage-fashion-1926-2026",
@@ -854,8 +788,8 @@
       "title": "Marilyn Monroe Centennial: Photographs by Lawrence Schiller",
       "artists": "Lawrence Schiller",
       "closes": "2027-03-28",
-      "url": "https://www.nyhistory.org/exhibitions/current",
-      "image": null,
+      "url": "https://www.nyhistory.org/exhibitions/marilyn-monroe-centennial-lawrence-schiller",
+      "image": "https://images.prismic.io/nyhs-prod/aG1oKcfdfaDgfxjp_MarilynMonroeLet%27sMakeLove%2C20thCenturyFoxStudios%2CLosAngeles%2CSeptember1960.PhotographbyLawrenceSchiller.jpg?auto=format,compress&rect=0,1726,6000,3749&w=1066&h=666",
       "isPhotography": true,
       "photoNote": "36 photographs of Monroe by Schiller"
     },
@@ -871,17 +805,6 @@
       "photoNote": "Group show of vintage press and paparazzi photographs; gelatin silver prints"
     },
     {
-      "id": "higher-pictures-generation::river-s-dream-2010-2020",
-      "galleryId": "higher-pictures-generation",
-      "title": "River’s Dream, 2010–2020",
-      "artists": "Curran Hatleberg",
-      "closes": "2026-12-23",
-      "url": "https://higherpictures.com/exhibitions/curran-hatleberg-rivers-dream/",
-      "image": "https://higherpictures.com/wp-content/uploads/2026/10/CurranHatleberg-0178.jpg",
-      "isPhotography": true,
-      "photoNote": "Pigment prints"
-    },
-    {
       "id": "dashwood-projects::nude-calendars",
       "galleryId": "dashwood-projects",
       "title": "Nude Calendars",
@@ -891,6 +814,17 @@
       "image": "https://freight.cargo.site/w/1200/i/D3271705693439232839843280322902/27-NYC-calendar-preview-1-copy.jpg",
       "isPhotography": true,
       "photoNote": "Staged nude portrait photographs from the 2027 calendars; prints"
+    },
+    {
+      "id": "leica-gallery-new-york::ways-of-seeing",
+      "galleryId": "leica-gallery-new-york",
+      "title": "Ways of Seeing",
+      "artists": "Daniel Arsham",
+      "closes": "2027-01-17",
+      "url": "https://leicacamerausa.com/leica-gallery-new-york/",
+      "image": null,
+      "isPhotography": true,
+      "photoNote": "Black-and-white photographs, archival and new"
     }
   ]
 }
